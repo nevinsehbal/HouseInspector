@@ -1,0 +1,8 @@
+streamlit>=1.37
+pandas>=2.2
+numpy>=2.0
+matplotlib>=3.9
+geopy>=2.4
+requests>=2.32
+folium>=0.17
+streamlit-searchbox>=0.1.24

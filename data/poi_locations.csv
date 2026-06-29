@@ -1,0 +1,1285 @@
+source_id,source_type,category,brand,name,line_refs,metro_lines,street,house_number,postcode,city,lat,lon
+node:31071749,node,ALDI,ALDI,ALDI,,,,,,,52.0900394,4.9021824
+node:34044320,node,Albert Heijn,Albert Heijn,Albert Heijn,1596,,Struytse Hoeck,91,3224HA,Hellevoetsluis,51.830358,4.1446045
+node:34044321,node,Albert Heijn,Albert Heijn,Albert Heijn,1858,,Evertsenplein,68,3221BL,Hellevoetsluis,51.8334023,4.1308333
+node:34044327,node,Albert Heijn,Albert Heijn,Albert Heijn,1386,,'t Plateau,31,3202GL,Spijkenisse,51.8551969,4.3167772
+node:34044329,node,Albert Heijn,Albert Heijn,Albert Heijn,1452,,Nieuwstraat,370,3201EG,Spijkenisse,51.8495906,4.33113
+node:34044365,node,Albert Heijn,Albert Heijn,Albert Heijn,1593,,Espenhof,20,3355BM,Papendrecht,51.8362059,4.7022251
+node:34044368,node,Albert Heijn,Albert Heijn,Albert Heijn,1197,,Hof van Holland,30,3332EH,Zwijndrecht,51.8229936,4.6526132
+node:34044372,node,Albert Heijn,Albert Heijn,Albert Heijn,8782,,Voorstraat,2a,4286AL,Almkerk,51.7710397,4.9614797
+node:34044379,node,Albert Heijn,Albert Heijn,Albert Heijn,1835,,Verdilaan,4,2671VX,Naaldwijk,51.9933135,4.2104505
+node:34044389,node,Albert Heijn,Albert Heijn,Albert Heijn,8522,,Keenenburgweg,15,2636GK,Schipluiden,51.9762582,4.3173129
+node:34044390,node,Albert Heijn,Albert Heijn,Albert Heijn,1352,,Ambachtsgaarde,162,2542EJ,'s-Gravenhage,52.0346704,4.2653449
+node:34044391,node,Albert Heijn,Albert Heijn,Albert Heijn,1678,,Mesdaglaan,199,3141HE,Maassluis,51.9186039,4.2608957
+node:34044395,node,Albert Heijn,Albert Heijn,Albert Heijn,1028,,De Stede,10,2543BG,'s-Gravenhage,52.0429615,4.2610868
+node:34044396,node,Albert Heijn,Albert Heijn,Albert Heijn,1225,,Hof van Spaland,1,3121CA,Schiedam,51.9347097,4.3769169
+node:34044402,node,Albert Heijn,Albert Heijn,Albert Heijn,1495,,Torenstraat,27,2513BN,'s-Gravenhage,52.0777507,4.3058926
+node:34044413,node,Albert Heijn,Albert Heijn,Albert Heijn,1343,,Theresiastraat,75,2593AB,'s-Gravenhage,52.0839381,4.3322813
+node:34044416,node,Albert Heijn,Albert Heijn,Albert Heijn,1298,,Weissenbruchstraat,116,2596GK,'s-Gravenhage,52.0902843,4.3205199
+node:34044418,node,Albert Heijn,Albert Heijn,Albert Heijn,1561,,Peppelweg,151,3053GL,Rotterdam,51.9608639,4.466891
+node:34044420,node,Albert Heijn,Albert Heijn,Albert Heijn,1367,,Nieuwe Binnenweg,288B,3021GS,Rotterdam,51.912715,4.458232
+node:34044421,node,Albert Heijn,Albert Heijn,Albert Heijn,1409,,Statenweg,103,3039HJ,Rotterdam,51.9307167,4.4576859
+node:34044422,node,Albert Heijn,Albert Heijn,Albert Heijn,1368,,Mathenesserplein,76,3022LD,Rotterdam,51.9178008,4.4448847
+node:34044424,node,Albert Heijn,Albert Heijn,Albert Heijn,1301,,Lange Kerkstraat,34,3111NP,Schiedam,51.9183074,4.4004374
+node:34044430,node,Albert Heijn,Albert Heijn,Albert Heijn,1151,,Weigelia,48,2262AB,Leidschendam,52.0873872,4.3829362
+node:34044435,node,Albert Heijn,Albert Heijn,Albert Heijn,1263,,Vasteland,108,3011BP,Rotterdam,51.9112483,4.4780746
+node:34044436,node,Albert Heijn,Albert Heijn,Albert Heijn,1414,,Goudse Rijweg,707,3031CG,Rotterdam,51.9282592,4.4890106
+node:34044437,node,Albert Heijn,Albert Heijn,Albert Heijn,8689,,Kleiweg,45,3051GJ,Rotterdam,51.9451639,4.4810961
+node:34044440,node,Albert Heijn,Albert Heijn,Albert Heijn,1592,,Mia van IJperenplein,89,3065JK,Rotterdam,51.9286636,4.5462089
+node:34044448,node,Albert Heijn,Albert Heijn,Albert Heijn,1274,,Lekkenburg,3,2804XA,Gouda,52.0320178,4.7043658
+node:34044455,node,Albert Heijn,Albert Heijn,Albert Heijn,1246,,Broekwegzijde,150,2725PE,Zoetermeer,52.0712071,4.4944326
+node:34044623,node,Dirk,Dirk,Dirk,,,Kopermolen,2,2317PB,Leiden,52.1762129,4.5062095
+node:34044631,node,Albert Heijn,Albert Heijn,Albert Heijn,8578,,Hoornesplein,137,2221BE,Katwijk,52.2061917,4.4190453
+node:34044634,node,Albert Heijn,Albert Heijn,Albert Heijn,1287,,Frederik Hendriklaan,80,2582BE,'s-Gravenhage,52.0942335,4.2772763
+node:34044635,node,Albert Heijn,Albert Heijn,Albert Heijn,1584,,Amsterdamsestraat,9,2587CN,'s-Gravenhage,52.1118054,4.2877102
+node:34044642,node,Albert Heijn,Albert Heijn,Albert Heijn,1565,,Terweeplein,3,2341CZ,Oegstgeest,52.1770212,4.4687044
+node:34044643,node,Albert Heijn,Albert Heijn,Albert Heijn,1069,,Irislaan,83,2343CH,Oegstgeest,52.1872095,4.4709416
+node:34044644,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Schoolstraat,1,2251BD,Voorschoten,52.1266432,4.448713
+node:34044645,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Stevensbloem,11,2331JA,Leiden,52.1510683,4.4530751
+node:34044646,node,Albert Heijn,Albert Heijn,Albert Heijn,1091,,Stadhoudersplein,4,2241EB,Wassenaar,52.1445745,4.4036561
+node:34044648,node,Albert Heijn,Albert Heijn,Albert Heijn,1393,,Sumatrastraat,8,2585CS,'s-Gravenhage,52.0919427,4.3043126
+node:34044667,node,Albert Heijn,Albert Heijn,Albert Heijn,8551,,Einsteinstraat,103,1433KJ,Kudelstaart,52.2340092,4.7492455
+node:34044670,node,LIDL,Lidl,Lidl,,,Händelplein,197,2151NN,Nieuw-Vennep,52.2711064,4.6204461
+node:34044971,node,ALDI,ALDI,ALDI,,,,,,,51.5915326,4.5255787
+node:34045001,node,ALDI,ALDI,ALDI,,,Zoomwijckplein,7,3262DA,Oud-Beijerland,51.8229514,4.3969905
+node:34045005,node,ALDI,ALDI,ALDI,,,Strijensestraat,61,3074GG,Rotterdam,51.896699,4.5100087
+node:34045006,node,ALDI,ALDI,ALDI,,,,,,,51.8734096,4.470013
+node:34045012,node,ALDI,ALDI,ALDI,,,Eudokiaplein,8-10,3037EP,Rotterdam,51.9328868,4.4712576
+node:34045017,node,ALDI,ALDI,ALDI,,,,,,,52.0568111,4.3374012
+node:34045018,node,ALDI,ALDI,ALDI,,,Papsouwselaan,1,2624AE,Delft,52.0021,4.35427
+node:34045024,node,ALDI,ALDI,ALDI,,,,,,,51.6845281,4.7965063
+node:34045025,node,ALDI,ALDI,ALDI,,,Grote Waardweg,1a,4251NV,Werkendam,51.8007294,4.904483
+node:34045029,node,ALDI,ALDI,ALDI,,,Maaskade,23A,3071NA,Rotterdam,51.9163326,4.499788
+node:34045031,node,ALDI,ALDI,ALDI,,,Bermweg,69,2906LB,Capelle aan den IJssel,51.9375291,4.5790335
+node:34045032,node,ALDI,ALDI,ALDI,,,De Donk,12-14,4761JK,Zevenbergen,51.6493242,4.6018429
+node:34045152,node,ALDI,ALDI,ALDI,,,Schoolstraat,6,2251BH,Voorschoten,52.12656,4.4478516
+node:34045156,node,ALDI,ALDI,ALDI,,,Van der Kunstraat,75,2521BA,'s-Gravenhage,52.0660431,4.3191582
+node:34045158,node,ALDI,ALDI,ALDI,,,Hofcampweg,57,2241KD,Wassenaar,52.1449557,4.4030782
+node:34045176,node,ALDI,ALDI,ALDI,,,,,,,52.2610255,4.5543455
+node:34045183,node,ALDI,ALDI,ALDI,,,Industrieweg,2,3442AE,Woerden,52.0805509,4.883273
+node:34045440,node,Albert Heijn,Albert Heijn,Albert Heijn,1864,,Oudeland,84,3335VH,Zwijndrecht,51.8189153,4.6102471
+node:34045443,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Sigmondstraat,52,4251ZB,Werkendam,51.8094199,4.8908224
+node:34045466,node,LIDL,Lidl,Lidl,,,Hildo Kroplaan,145,2552XR,'s-Gravenhage,52.0542814,4.2499381
+node:34045469,node,Albert Heijn,Albert Heijn,Albert Heijn,1300,,Hildo Kroplaan,20,2552XS,'s-Gravenhage,52.0548021,4.250892
+node:34045470,node,Albert Heijn,Albert Heijn,Albert Heijn,1845,,Loosduinse Hoofdplein,260,2553CT,'s-Gravenhage,52.0527523,4.2344391
+node:34045475,node,Albert Heijn,Albert Heijn,Albert Heijn,1842,,Goeverneurplein,20,2523EC,'s-Gravenhage,52.0555477,4.3142656
+node:34045477,node,PLUS,PLUS,PLUS,,,Heeswijkplein,200,2531HV,'s-Gravenhage,52.0515,4.3045
+node:34045482,node,Albert Heijn,Albert Heijn,Albert Heijn,1830,,Strijensestraat,77,3074GH,Rotterdam,51.8962902,4.5099096
+node:34045486,node,Albert Heijn,Albert Heijn,Albert Heijn,1822,,Eudokiaplein,12,3037BT,Rotterdam,51.9328876,4.4707503
+node:34045492,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Prado,1,2907ZG,Capelle aan den IJssel,51.9522234,4.5942747
+node:34045509,node,PLUS,PLUS,PLUS,,,Kleine Haven,11,2851BP,Haastrecht,52.0012941,4.7754273
+node:34045643,node,Albert Heijn,Albert Heijn,Albert Heijn,1853,,Conradkade,67,2517BS,'s-Gravenhage,52.0806052,4.2846234
+node:34045683,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Oude Gemeneweg,5-7,2391BE,Hazerswoude-Dorp,52.0968209,4.591716
+node:34045694,node,Albert Heijn,Albert Heijn,Albert Heijn,1215,,Kopermolen,44,2317PB,Leiden,52.1767919,4.5050317
+node:34045952,node,Dirk,Dirk,Dirk,,,Visserijkade,2,2225TV,Katwijk,52.2047151,4.4078366
+node:34046046,node,PLUS,PLUS,PLUS,,,Goudseweg,22,2821BG,Stolwijk,51.9730276,4.7704346
+node:34046092,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Koningshoek,93101,3144BA,Maassluis,51.9279014,4.2381995
+node:34046093,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Tesselseplein,37,2583HR,'s-Gravenhage,52.0897506,4.2576197
+node:34046094,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Leyweg,709R,2545GM,'s-Gravenhage,52.0464172,4.2777017
+node:34046097,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Parallelweg,8,3131DG,Vlaardingen,51.903877,4.343911
+node:34046098,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Oude Wal,37A,3193EM,Hoogvliet Rotterdam,51.8710817,4.3535402
+node:34046105,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Linnaeusweg,106,2771HH,Boskoop,52.0648851,4.6483683
+node:34046108,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Plataanstraat,6,2803SW,Gouda,52.0291537,4.6900785
+node:34046114,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Voorstraat,49,2225EL,Katwijk,52.2034652,4.3971492
+node:34046115,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Levendaal,20,2311JL,Leiden,52.1552369,4.4938788
+node:34046116,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Oegstgeesterweg,48,2231AZ,Rijnsburg,52.1881731,4.4435454
+node:34046117,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Poortwacht,139,2353ED,Leiderdorp,52.1708471,4.5345348
+node:34046119,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Willem Kloosstraat,66,2394BD,Hazerswoude-Rijndijk,52.1278604,4.5868952
+node:34046120,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Grachtweg,47,2161HL,Lisse,52.2589854,4.5567107
+node:34046121,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Provinciepassage,108,2408EV,Alphen aan den Rijn,52.1241939,4.651553
+node:34046251,node,Albert Heijn,Albert Heijn,Albert Heijn,1679,,Koningshoek,91001,3144BA,Maassluis,51.9287507,4.2403195
+node:34046404,node,LIDL,Lidl,Lidl,,,Lengweg,153,3192BJ,Hoogvliet Rotterdam,51.8556772,4.3572499
+node:34046407,node,LIDL,Lidl,Lidl,,,Middenbaan-Noord,202,3191EL,Hoogvliet Rotterdam,51.864672,4.3546515
+node:34046485,node,LIDL,Lidl,Lidl,,,Boerhaaveplein,3,2343LT,Oegstgeest,52.1914572,4.4755996
+node:34046501,node,Albert Heijn,Albert Heijn,Albert Heijn,1253,,Händelplein,185,2151NN,Nieuw-Vennep,52.2707268,4.6197822
+node:44141620,node,Hoogvliet,Hoogvliet,Hoogvliet,,,,,,,51.8652855,4.3641111
+node:44171855,node,Hoogvliet,Hoogvliet,Hoogvliet,17,,,,,,51.8718436,4.3373154
+node:122515985,node,HEMA,HEMA,HEMA,210,,Taatedam,53-55,2225BN,Katwijk,52.2046062,4.3955625
+node:132448746,node,LIDL,Lidl,Lidl,,,Iepenlaan,1A,3442EK,Woerden,52.0815338,4.8766031
+node:207135087,node,PLUS,PLUS,PLUS,,,,,,,51.922311,4.391203
+node:253505594,node,PLUS,PLUS,PLUS,,,Markkant,10,4906KD,Oosterhout,51.647301,4.8327257
+node:264964533,node,Albert Heijn,Albert Heijn,Albert Heijn,1239,,Petuniatuin,12,2724NA,Zoetermeer,52.0634756,4.5153084
+node:265044488,node,HEMA,HEMA,HEMA,322,,Lange Voort,2S,2341KA,Oegstgeest,52.1859799,4.4709049
+node:266497328,node,PLUS,PLUS,PLUS,,,,,,,52.0353665,4.3069515
+node:267327072,node,PLUS,PLUS,PLUS,,,Emmastraat,84,3181GC,Rozenburg,51.9064152,4.2408458
+node:276992184,node,Albert Heijn,Albert Heijn,Albert Heijn,8646,,Dorpsstraat,2,2361BB,Warmond,52.1955272,4.5022503
+node:277431057,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Pr Johan Friso Promenade,5,2284DD,Rijswijk,52.0385385,4.3146665
+node:283923576,node,ALDI,ALDI,ALDI,,,Merwedestraat,50B,3313CS,Dordrecht,51.8190117,4.6963665
+node:290924768,node,PLUS,PLUS,PLUS,,,,,,,51.913837,4.5208547
+node:306255097,node,HEMA,HEMA,HEMA,203,,Hoofdstraat,246,2171BP,Sassenheim,52.2269644,4.5232756
+node:307608129,node,Dirk,Dirk,Dirk,,,Langegracht,3,2312NV,Leiden,52.1631556,4.4906961
+node:308650197,node,Dirk,Dirk,Dirk,,,,,,,52.151153,4.4528314
+node:311876081,node,Xenos,Xenos,Xenos,,,Pynepoort,11,2611MD,Delft,52.0099708,4.3639453
+node:372834886,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Dr H. Colijnlaan,300,2283ZA,Rijswijk,52.041143,4.3212959
+node:410296036,node,Albert Heijn,Albert Heijn,Albert Heijn,1530,,Laan van Wateringse Veld,688,2548CM,'s-Gravenhage,52.0304342,4.288031
+node:410592100,node,PLUS,PLUS,PLUS,,,Stadhoudersplein,135,3038EA,Rotterdam,51.9318996,4.4633961
+node:428595111,node,Albert Heijn,Albert Heijn,Albert Heijn,1637,,Zeestraat,14a,2211XG,Noordwijkerhout,52.262868,4.4912853
+node:428595135,node,Albert Heijn,Albert Heijn,Albert Heijn,1590,,Koninginneweg,11B,2771DN,Boskoop,52.0736876,4.658399
+node:428860461,node,Albert Heijn,Albert Heijn,Albert Heijn,1427,,Parijsplein,19,2548VL,'s-Gravenhage,52.0197578,4.2973022
+node:429685277,node,Albert Heijn,Albert Heijn,Albert Heijn,1603,,Gedempt Kanaal,99,3241DB,Middelharnis,51.7609986,4.1560225
+node:429685278,node,Albert Heijn,Albert Heijn,Albert Heijn,1636,,Sint-Jobsweg,116,3024EJ,Rotterdam,51.9040116,4.458964
+node:429685279,node,Albert Heijn,Albert Heijn,Albert Heijn,1540,,Lijnbaan,121,3012EN,Rotterdam,51.9189765,4.4768701
+node:429685286,node,Albert Heijn,Albert Heijn,Albert Heijn,1623,,Poolsterstraat,36,3067LX,Rotterdam,51.9504636,4.554058
+node:429685288,node,Albert Heijn,Albert Heijn,Albert Heijn,1509,,Oudedijk,149,3061AA,Rotterdam,51.9281544,4.5098783
+node:429685289,node,Albert Heijn,Albert Heijn,Albert Heijn,1345,,Van Beuningenhaven,10,2993EH,Barendrecht,51.8470015,4.4986719
+node:429685291,node,Albert Heijn,Albert Heijn,Albert Heijn,1639,,Reeweg,88,3342AC,Hendrik-Ido-Ambacht,51.8452829,4.6302949
+node:429685292,node,Albert Heijn,Albert Heijn,Albert Heijn,1154,,Makado-Center,41,2951EH,Alblasserdam,51.8638572,4.6575937
+node:429685304,node,Albert Heijn,Albert Heijn,Albert Heijn,1564,,Wagenhoek,9,4731JB,Oudenbosch,51.5893415,4.5247064
+node:429685305,node,Albert Heijn,Albert Heijn,Albert Heijn,8533,,St. Janstraat,91,4741AN,Hoeven,51.5818923,4.5831435
+node:429685307,node,Albert Heijn,Albert Heijn,Albert Heijn,1324,,Beeksestraat,55,4841GB,Prinsenbeek,51.604291,4.7171309
+node:429685308,node,Albert Heijn,Albert Heijn,Albert Heijn,8791,,Nieuwstraat,104,4921CZ,Made,51.6744798,4.7835632
+node:430401150,node,Albert Heijn,Albert Heijn,Albert Heijn,8649,,Sterrenhof,18,3204AT,Spijkenisse,51.8423024,4.3238839
+node:450551320,node,Hoogvliet,Hoogvliet,Hoogvliet,,,,,,,52.1279641,4.6612629
+node:472337320,node,LIDL,Lidl,Lidl,,,Vijf Meiplein,15,2321BN,Leiden,52.1475229,4.4799792
+node:472337349,node,HEMA,HEMA,HEMA,321,,Bevrijdingsplein,92,2321CV,Leiden,52.1470284,4.476743
+node:472763108,node,LIDL,Lidl,Lidl,,,Westerkade,4,2802SL,Gouda,52.0095145,4.7006591
+node:478884809,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Dorpsstraat,84,2665BK,Bleiswijk,52.0117535,4.5299566
+node:483554542,node,Kruidvat,Kruidvat,Kruidvat,7917,,'t Plateau,16,3202GM,Spijkenisse,51.8548282,4.3168122
+node:487289689,node,Dirk,Dirk,Dirk,,,Laan van Bol'Es,13,3122AE,Schiedam,51.9281383,4.3723692
+node:490604402,node,LIDL,Lidl,Lidl,,,Hoefweg,133,2665CD,Bleiswijk,52.0168654,4.5340172
+node:539078336,node,PLUS,PLUS,PLUS,,,Nassaulaan,23A,2628GA,Delft,52.0070601,4.3753308
+node:549118643,node,HEMA,HEMA,HEMA,66,,Molslaan,33,2611RJ,Delft,52.0102667,4.3623734
+node:560101155,node,HEMA,HEMA,HEMA,204,,Hoofdstraat,41,2202ET,Noordwijk,52.2432468,4.4337331
+node:570235135,node,PLUS,PLUS,PLUS,,,,,,,51.9658301,4.6068334
+node:581993372,node,Dirk,Dirk,Dirk,,,Nieuwe Binnenweg,24-30,3015BA,Rotterdam,51.9164072,4.4706905
+node:582783136,node,ALDI,ALDI,ALDI,,,Stationsplein,220,2312AR,Leiden,52.1647382,4.4821589
+node:628220062,node,Dirk,Dirk,Dirk,,,Walenburgerweg,139B,3039AJ,Rotterdam,51.926857,4.4625314
+node:638452133,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Dorpsstraat,88,2712AM,Zoetermeer,52.0560154,4.498032
+node:649810754,node,PLUS,PLUS,PLUS,,,Dorpsplein,22,3235AD,Rockanje,51.8742591,4.0693088
+node:663312354,node,PLUS,PLUS,PLUS,,,Binnenhof,2,3069KV,Rotterdam,51.9606451,4.5350934
+node:663312557,node,ALDI,ALDI,ALDI,,,,,,,51.960454,4.5324457
+node:663312563,node,LIDL,Lidl,Lidl,,,Niels Bohrplaats,25,3068JK,Rotterdam,51.9594531,4.534415
+node:664811351,node,Dirk,Dirk,Dirk,,,Burgemeester Sweenslaan,15f,2262BN,Leidschendam,52.0907022,4.3908177
+node:664901971,node,PLUS,PLUS,PLUS,,,Prins Frederiklaan,185,2263HA,Leidschendam,52.09776,4.4026518
+node:678587324,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Hoofdstraat,104,2235CK,Valkenburg,52.1763046,4.4377941
+node:693197645,node,Albert Heijn,Albert Heijn,Albert Heijn,,,,,,,51.9104665,4.3398177
+node:705590372,node,LIDL,Lidl,Lidl,,,Hof ter Bergen,20,2861DR,Bergambacht,51.9306369,4.786225
+node:707011000,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Doorsteek,9,4791HR,Klundert,51.6629244,4.5331859
+node:724185674,node,ALDI,ALDI,ALDI,,,De Smidse,17,2841XW,Moordrecht,51.9866563,4.6690004
+node:726498302,node,Albert Heijn,Albert Heijn,Albert Heijn,1290,,Escamplaan,281,2547EA,'s-Gravenhage,52.0620902,4.2700917
+node:730569361,node,Dirk,Dirk,Dirk,,,,,,,52.2347515,4.4471509
+node:747508440,node,PLUS,PLUS,PLUS Van Velzen,490,,President Kennedylaan,2A,3411BR,Lopik,51.9747263,4.9505623
+node:792621127,node,Albert Heijn,Albert Heijn,Albert Heijn,1503,,Grote Marktstraat,5-7,2511BH,'s-Gravenhage,52.0754869,4.3097155
+node:792621132,node,Albert Heijn,Albert Heijn,Albert Heijn,1487,,Laan van Meerdervoort,52,2517AM,'s-Gravenhage,52.0853196,4.2965273
+node:792621135,node,Albert Heijn,Albert Heijn,Albert Heijn,1453,,Maltaplein,52,3059XW,Rotterdam,51.980319,4.5830911
+node:799550526,node,LIDL,Lidl,Lidl,,,Dr H.J. van Mooklaan,133,2286BC,Rijswijk,52.0285826,4.3138547
+node:839117319,node,Dirk,Dirk,Dirk,,,Pinkstraat,6,3028XX,Rotterdam,51.918134,4.4180955
+node:839684555,node,Albert Heijn,Albert Heijn,Albert Heijn,1359,,Markt,50,2801JL,Gouda,52.0121033,4.7099167
+node:846348635,node,Hoogvliet,Hoogvliet,Hoogvliet,17+17a,,,,,,51.8733094,4.3863924
+node:850775061,node,Dirk,Dirk,Dirk,,,Broersveld,24,3111LJ,Schiedam,51.9157416,4.4013008
+node:861655582,node,LIDL,Lidl,Lidl,,,Van Bergenplein,8,4871CE,Etten-Leur,51.5856274,4.6543894
+node:873538488,node,HEMA,HEMA,HEMA,220,,Schoolstraat,140,2251BK,Voorschoten,52.1252276,4.4460077
+node:879221616,node,PLUS,PLUS,PLUS,,,Kerkplein,1,2751EA,Moerkapelle,52.0440435,4.5750063
+node:879338364,node,Kruidvat,Kruidvat,Kruidvat,2933,,Hoogstraat,18,4201CB,Gorinchem,51.830137,4.9757641
+node:879350220,node,PLUS,PLUS,PLUS Tim Walg,,,Westwagenstraat,40,4201HJ,Gorinchem,51.830634,4.9711869
+node:886560816,node,Xenos,Xenos,Xenos,,,,,,,52.0857212,4.8826268
+node:886561031,node,HEMA,HEMA,HEMA,75,,Groenendaal,38,3441BD,Woerden,52.0855576,4.8824815
+node:899487585,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Kennedylaan,118,2324EZ,Leiden,52.1410173,4.4717611
+node:902461029,node,LIDL,Lidl,Lidl,,,Pesetastraat,50,2991XT,Barendrecht,51.8725729,4.5468023
+node:919678025,node,Kruidvat,Kruidvat,Kruidvat,7373,,Spinozaweg,395,3076ET,Rotterdam,51.8772569,4.5183287
+node:919973754,node,Zeeman,Zeeman,Zeeman,160,,Bastiaanpoort,2,2611MC,Delft,52.0096463,4.3639259
+node:928525003,node,HEMA,HEMA,HEMA,252,,Jan Kwakplaats,20,3067AM,Rotterdam,51.9414794,4.5485728
+node:971847564,node,HEMA,HEMA,HEMA,103,,Langstraat,154,2242JZ,Wassenaar,52.1428623,4.3950756
+node:988736780,node,PLUS,PLUS,PLUS Elbert van den Doel,283,,Dr. H.B. Wiardi Beckmanplein,37,4207NA,Gorinchem,51.8368143,4.9926442
+node:1030073939,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Damstraat,8,2265AG,Leidschendam,52.0810137,4.3979702
+node:1038583900,node,Zeeman,Zeeman,Zeeman,,,Bevrijdingsplein,102,2321CV,Leiden,52.1472818,4.4773123
+node:1092123720,node,Dirk,Dirk,Dirk,,,Starrenburglaan,47,2241NB,Wassenaar,52.1478352,4.4010137
+node:1116500558,node,HEMA,HEMA,HEMA,49,,Koningin Julianalaan,231,2273JG,Voorburg,52.0759405,4.3593974
+node:1132082909,node,Dirk,Dirk,Dirk,,,Schiedamseweg,204,3025AM,Rotterdam,51.9112209,4.4390386
+node:1156367975,node,PLUS,PLUS,PLUS Van Dijk,,,Herenstraat,45,2215KD,Voorhout,52.2210454,4.4816367
+node:1215770776,node,PLUS,PLUS,PLUS,,,,,,,51.838254,4.1325248
+node:1256703153,node,Zeeman,Zeeman,Zeeman,,,Reigerhof,128,2914KE,Nieuwerkerk aan den IJssel,51.9676956,4.6178611
+node:1313059817,node,PLUS,PLUS,PLUS,,,,,,,51.9178595,4.566124
+node:1323271909,node,HEMA,HEMA,HEMA,,,Stationsplein,5g,2312AJ,Leiden,52.1658456,4.4824529
+node:1334993907,node,Dirk,Dirk,Dirk,,,Raadhuisplein,87,2922AJ,Krimpen aan den IJssel,51.91468,4.5882508
+node:1363042815,node,Dirk,Dirk,Dirk,,,Malmö,1,3124KG,Schiedam,51.9438528,4.3815447
+node:1367180091,node,Hoogvliet,Hoogvliet,Hoogvliet,17,,,,,,51.8748043,4.3808478
+node:1394207849,node,Zeeman,Zeeman,Zeeman,,,Stadhoudersplein,134,3038EA,Rotterdam,51.9319162,4.4631131
+node:1399105801,node,Albert Heijn,Albert Heijn,Albert Heijn,8772,,Dorpstienden,14,3253AS,Ouddorp,51.809525,3.93415
+node:1399798043,node,ALDI,ALDI,ALDI,,,Borodinlaan,74,3122HB,Schiedam,51.9336673,4.3674351
+node:1403544749,node,PLUS,PLUS,PLUS,,,Geuzenplein,5-7,3123CK,Schiedam,51.9419839,4.3677354
+node:1414545873,node,LIDL,Lidl,Lidl,,,Prins Hendrikstraat,293,3151AK,Hoek van Holland,51.9784184,4.1288336
+node:1421692718,node,LIDL,Lidl,Lidl,,,Jacques Dutilhweg,193,3065KA,Rotterdam,51.9303488,4.558589
+node:1435199903,node,HEMA,HEMA,HEMA,,,Raadhuisplein,104,2922AK,Krimpen aan den IJssel,51.9149706,4.5890832
+node:1436502492,node,Dirk,Dirk,Dirk,,,Damstraat,27,3201DA,Spijkenisse,51.8511346,4.3317966
+node:1437033087,node,LIDL,Lidl,Lidl,,,Laan van Nieuw Blankenburg,234,3181AL,Rozenburg,51.9005407,4.2551904
+node:1437127422,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Molenweg,71,3181AT,Rozenburg,51.904433,4.2501086
+node:1448467673,node,Dirk,Dirk,Dirk,,,Prinsenplein,50,3078GX,Rotterdam,51.8911394,4.5521412
+node:1452784938,node,Albert Heijn,Albert Heijn,Albert Heijn,1142,,Piazza Center,74,4204BS,Gorinchem,51.8370599,4.9618351
+node:1452785217,node,Kruidvat,Kruidvat,Kruidvat,2798,,Piazza Center,84,4204BT,Gorinchem,51.8372449,4.9621629
+node:1452785592,node,Zeeman,Zeeman,Zeeman,,,Piazza Center,98,4204BT,Gorinchem,51.8368287,4.9626529
+node:1455100202,node,ALDI,ALDI,ALDI,,,Gildenweg,133,4204GG,Gorinchem,51.8373801,4.9500302
+node:1464246598,node,HEMA,HEMA,HEMA,,,,,,,51.9039126,4.5042101
+node:1473674380,node,Albert Heijn,Albert Heijn,Albert Heijn,,,De Loper,85,3137DD,Vlaardingen,51.9322757,4.3457954
+node:1476417006,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Huis te Veldelaan,2,3155SE,Maasland,51.934045,4.2693541
+node:1482519194,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Vierhavensstraat,147,3029BB,Rotterdam,51.9095285,4.4362514
+node:1482519209,node,Xenos,Xenos,Xenos,,,Vierhavensstraat,131,,Rotterdam,51.9090756,4.4371325
+node:1493332415,node,HEMA,HEMA,HEMA,,,Sint Jorisplein,58,2981RD,Ridderkerk,51.8699303,4.6009169
+node:1503115861,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Dabbehof,34,3255XB,Oude-Tonge,51.6895999,4.2131633
+node:1507961425,node,ALDI,ALDI,ALDI,,,,,,,51.8527409,4.3181758
+node:1523625759,node,HEMA,HEMA,HEMA,,,Dollard,26,3332EE,Zwijndrecht,51.8237024,4.6512563
+node:1538640717,node,HEMA,HEMA,HEMA,,,,,,,51.8869284,4.4909288
+node:1547889706,node,HEMA,HEMA,HEMA,,,,,,,51.8624818,4.6572484
+node:1554737508,node,HEMA,HEMA,HEMA,,,Nieuwe Passage,34,3111EG,Schiedam,51.9154834,4.4002711
+node:1556265289,node,HEMA,HEMA,HEMA,,,Veerplein,130,3131CN,Vlaardingen,51.9101087,4.3399733
+node:1559712647,node,LIDL,Lidl,Lidl,,,Reigerlaan,50,3136JK,Vlaardingen,51.931107,4.3551102
+node:1560893784,node,LIDL,Lidl,Lidl,,,Westeinde,32,3146BZ,Maassluis,51.9372286,4.2276588
+node:1560902125,node,PLUS,PLUS,PLUS,,,Oranjeplein,1,2676XP,Maasdijk,51.9599093,4.2146366
+node:1569996640,node,HEMA,HEMA,HEMA,,,Binnenban,4,3191CH,Hoogvliet Rotterdam,51.8662841,4.3539903
+node:1571086365,node,HEMA,HEMA,HEMA,337,,Troelstralaan,71A,2624ET,Delft,51.9976297,4.3519991
+node:1575396920,node,LIDL,Lidl,Lidl,,,Laan van Wateringse Veld,484,2548CL,'s-Gravenhage,52.0313119,4.2872565
+node:1576144828,node,LIDL,Lidl,Lidl,,,'t Plateau,3,3202GL,Spijkenisse,51.8541632,4.3172402
+node:1591444484,node,Albert Heijn,Albert Heijn,Albert Heijn,1457,,Van Eesterenplein,99,3315KT,Dordrecht,51.8036517,4.7176351
+node:1595402191,node,Albert Heijn,Albert Heijn,Albert Heijn,1542,,Korte Parallelweg,165,3311JN,Dordrecht,51.8101449,4.6554593
+node:1595438336,node,PLUS,PLUS,PLUS Bieshof,766,,Van Eesterenplein,23,3315KS,Dordrecht,51.8030443,4.7180476
+node:1596614254,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Talmastraat,16,3371VG,Hardinxveld-Giessendam,51.8256504,4.8329055
+node:1604048246,node,HEMA,HEMA,HEMA,,,Keizerstraat,144,2584BM,'s-Gravenhage,52.1049155,4.275312
+node:1648793140,node,LIDL,Lidl,Lidl,,,Struytse Hoeck,59,3224HA,Hellevoetsluis,51.8315576,4.1473632
+node:1648793158,node,LIDL,Lidl,Lidl,,,Hoonaartstraat,27,3222CK,Hellevoetsluis,51.8366294,4.1321929
+node:1654630676,node,PLUS,PLUS,PLUS,,,Julianalaan,1,4731JM,Oudenbosch,51.5905426,4.5281417
+node:1658150164,node,Dirk,Dirk,Dirk,,,Kort-Ambachtlaan,24,3333EP,Zwijndrecht,51.812065,4.626283
+node:1673482122,node,Zeeman,Zeeman,Zeeman,,,,,,,52.0770366,4.2711958
+node:1673535584,node,HEMA,HEMA,HEMA,,,Gevers Deynootweg,990-79,2586BZ,'s-Gravenhage,52.1146175,4.2831654
+node:1678137985,node,HEMA,HEMA,HEMA,,,,,,,52.0565089,4.3365286
+node:1684332118,node,HEMA,HEMA,HEMA,,,Peppelweg,113,3053GJ,Rotterdam,51.9605375,4.469585
+node:1696773023,node,HEMA,HEMA,HEMA,,,,,,,52.0792029,4.2691241
+node:1700969598,node,ALDI,ALDI,ALDI,,,Olmenlaan,14-22,2982CP,Ridderkerk,51.8736292,4.5865487
+node:1702620904,node,HEMA,HEMA,HEMA,,,Kerkbuurt,43,3361BC,Sliedrecht,51.8199815,4.7748349
+node:1702720039,node,ALDI,ALDI,ALDI,,,Rijnstraat,319,3363EJ,Sliedrecht,51.8273502,4.7730628
+node:1702720041,node,Dirk,Dirk,Dirk,,,Fazantplein,3,3362BA,Sliedrecht,51.8231378,4.7901902
+node:1721865263,node,HEMA,HEMA,HEMA,,,Langestraat,125,2691BD,'s-Gravenzande,52.0029509,4.160961
+node:1722846199,node,HEMA,HEMA,HEMA,,,Herenstraat,18,2671JA,Naaldwijk,51.993562,4.2064482
+node:1763590356,node,Albert Heijn,Albert Heijn,Albert Heijn,1079,,Keizerswaard,33,3078AL,Rotterdam,51.8873508,4.5465568
+node:1763590361,node,Dirk,Dirk,Dirk,,,Keizerswaard,58,3078AM,Rotterdam,51.8867666,4.5484052
+node:1763590370,node,PLUS,PLUS,PLUS,,,Bredenoord,8-16,3079JE,Rotterdam,51.8826931,4.5519537
+node:1764489847,node,Albert Heijn,Albert Heijn,Albert Heijn,1138,,Asterlo,22,3085AD,Rotterdam,51.8740488,4.4833841
+node:1764489886,node,PLUS,PLUS,PLUS,,,Schere,4-6,3085DW,Rotterdam,51.8750795,4.493568
+node:1771220286,node,LIDL,Lidl,Lidl,,,Ruggeplein,10,3232AH,Brielle,51.8996994,4.154028
+node:1774641739,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Oosterheemplein,480,2721NJ,Zoetermeer,52.0601186,4.5404356
+node:1782081855,node,Albert Heijn,Albert Heijn,Albert Heijn,1633,,Jacoba van Beierenhof,29,2215JK,Voorhout,52.2229429,4.485687
+node:1786157941,node,Albert Heijn,Albert Heijn,Albert Heijn,,,,,,,51.8842168,4.6052283
+node:1786182393,node,PLUS,PLUS,PLUS,,,Vlietplein,191,2986GM,Ridderkerk,51.8654336,4.6185059
+node:1787929474,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Ackershof,53,2641DZ,Pijnacker,52.0194104,4.4337004
+node:1799072925,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Lange Baan,6,2632GC,Nootdorp,52.0452529,4.3915828
+node:1800890270,node,Albert Heijn,Albert Heijn,Albert Heijn,,,,,,,52.0937144,4.323737
+node:1803286500,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Turfmarkt,103,2511DP,'s-Gravenhage,52.0789229,4.3207167
+node:1805609531,node,Albert Heijn,Albert Heijn,Albert Heijn,1399,,,,,,52.0096885,4.3607877
+node:1810087705,node,HEMA,HEMA,HEMA,,,Herenstraat,96,2215KK,Voorhout,52.2215045,4.4816353
+node:1811916226,node,HEMA,HEMA,HEMA,,,Stadhuispassage,2,3201ES,Spijkenisse,51.8482975,4.3292953
+node:1838287281,node,HEMA,HEMA,HEMA,23,,Haarlemmerstraat,130-136,2312GE,Leiden,52.1603302,4.4921812
+node:1841274128,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Picassopassage,38,2907ME,Capelle aan den IJssel,51.9535059,4.584353
+node:1841274132,node,LIDL,Lidl,Lidl,,,Picassopassage,18,2907ME,Capelle aan den IJssel,51.9529624,4.5849321
+node:1845949900,node,HEMA,HEMA,HEMA,,,,,,,52.0371406,4.3153867
+node:1851668122,node,Albert Heijn,Albert Heijn,Albert Heijn,1546,,Lijnbaan,295,2728AH,Zoetermeer,52.075492,4.5200965
+node:1854792502,node,Albert Heijn,Albert Heijn,Albert Heijn,,,,,,,51.9629032,4.5542391
+node:1855406572,node,Albert Heijn,Albert Heijn,Albert Heijn,8771,,Hagastraat,1,3114NC,Schiedam,51.9075367,4.4020009
+node:1859254436,node,Albert Heijn,Albert Heijn,Albert Heijn,2306,,Admiraalsplein,162,3317BC,Dordrecht,51.7911725,4.6538136
+node:1864484756,node,LIDL,Lidl,Lidl,,,Kesterenlaan,150,4822WK,Breda,51.6131776,4.723539
+node:1876040130,node,Dirk,Dirk,Dirk,,,,,,,51.9657557,4.562019
+node:1878341637,node,Dirk,Dirk,Dirk,,,Vechtstraat,1,2987CX,Ridderkerk,51.8932101,4.5802154
+node:1881461468,node,Albert Heijn,Albert Heijn,Albert Heijn,1134,,Ridderhof,25,2981ET,Ridderkerk,51.8700839,4.5988318
+node:1882670898,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Burgemeester Colijnstraat,32,2771GG,Boskoop,52.0756359,4.6593442
+node:1888737375,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Oud-Bodegraafseweg,23,2411HS,Bodegraven,52.083524,4.7441242
+node:1894856982,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Valkenboslaan,173E,2563CK,'s-Gravenhage,52.072543,4.275068
+node:1895927286,node,PLUS,PLUS,PLUS Van Dijk,,,Noordplein,25,2371DA,Roelofarendsveen,52.2016669,4.6327966
+node:1910410489,node,ALDI,ALDI,ALDI,,,Oosterheemplein,403,2721NG,Zoetermeer,52.0608339,4.5406862
+node:1910410495,node,HEMA,HEMA,HEMA,,,Oosterheemplein,486,2721NJ,Zoetermeer,52.0598116,4.5402511
+node:1910410560,node,Kruidvat,Kruidvat,Kruidvat,nnb,,Oosterheemplein,483,2721NJ,Zoetermeer,52.0600966,4.5401567
+node:1918882304,node,PLUS,PLUS,PLUS,,,Bikolaan,171,2622GS,Delft,51.9819816,4.3455057
+node:1921984704,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Hoofdstraat,76A,2678CL,De Lier,51.9745541,4.2511833
+node:1925327550,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Fahrenheitstraat,709,2561DE,'s-Gravenhage,52.0802958,4.2679535
+node:1928064654,node,Dirk,Dirk,Dirk,,,Ackershof,79,2641BL,Pijnacker,52.0186302,4.4309244
+node:1928917587,node,PLUS,PLUS,PLUS Koelhuis,,,de Vlashoeck,24-30,2661LM,Bergschenhoek,51.9885628,4.5013917
+node:1938130639,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Stationsweg,16,2515BN,'s-Gravenhage,52.0736708,4.3184231
+node:1947909531,node,Dirk,Dirk,Dirk,,,Markt,21,4751HS,Oud Gastel,51.5876154,4.4602043
+node:1949401939,node,HEMA,HEMA,HEMA,,,Lekkenburg,11,2804XA,Gouda,52.0326025,4.7043949
+node:1950391867,node,Albert Heijn,Albert Heijn,Albert Heijn,1802,,Betje Wolffstraat,134,2533HT,'s-Gravenhage,52.048927,4.2910989
+node:1962428167,node,Albert Heijn,Albert Heijn,Albert Heijn,,,,,,,52.2615079,4.559706
+node:1969061889,node,LIDL,Lidl,Lidl,,,Lierweg,107,2678CV,De Lier,51.9781974,4.2657282
+node:1974983358,node,Dirk,Dirk,Dirk,,,Binnenrotte,77,3011HB,Rotterdam,51.9233083,4.4838381
+node:1976782960,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Weimarstraat,118,2562HC,'s-Gravenhage,52.0759707,4.2815693
+node:1992361315,node,Albert Heijn,Albert Heijn,Albert Heijn,,,,,,,51.9319892,4.5893892
+node:1994418217,node,HEMA,HEMA,HEMA,,,Poolsterstraat,97,3067LX,Rotterdam,51.9488923,4.5548778
+node:2005375782,node,LIDL,Lidl,Lidl,,,Petuniatuin,54,2724NB,Zoetermeer,52.0639577,4.5145752
+node:2063763264,node,LIDL,Lidl,Lidl,,,Melkweg,149,2221NP,Katwijk,52.2121481,4.4180456
+node:2078702653,node,ALDI,ALDI,ALDI,,,Euromarkt,89,2408BC,Alphen aan den Rijn,52.1264261,4.651072
+node:2105447710,node,Albert Heijn,Albert Heijn,Albert Heijn,1342,,Bentinckplein,40,3039KM,Rotterdam,51.927001,4.4618502
+node:2122655276,node,Dirk,Dirk,Dirk,,,,,,,52.2642677,4.6324571
+node:2140074774,node,LIDL,Lidl,Lidl,,,Burgemeester Baumannlaan,195,3042AD,Rotterdam,51.9344433,4.4285739
+node:2153312559,node,LIDL,Lidl,Lidl,,,Mathenesserdijk,123,3027BG,Rotterdam,51.9159915,4.4369206
+node:2266860053,node,LIDL,Lidl,Lidl,,,Oudeland,122,3335VJ,Zwijndrecht,51.81956,4.6099551
+node:2288042587,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Vlietlaan,61,3061DV,Rotterdam,51.9287252,4.5014878
+node:2288890193,node,Hoogvliet,Hoogvliet,Hoogvliet,,,,,,,51.8606168,4.3667811
+node:2313543935,node,Dirk,Dirk,Dirk,,,Troelstralaan,77-85,2624ET,Delft,51.9972169,4.3509566
+node:2315132427,node,Hoogvliet,Hoogvliet,Hoogvliet,,,,,,,51.8606048,4.3669189
+node:2315132431,node,Hoogvliet,Hoogvliet,Hoogvliet,,,,,,,51.8606649,4.3666724
+node:2321522268,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Prins Bernhardstraat,9,2396GA,Koudekerk aan den Rijn,52.1331199,4.600758
+node:2345375751,node,PLUS,PLUS,PLUS,,,,,,,51.7018198,4.8467512
+node:2357364990,node,Albert Heijn,Albert Heijn,Albert Heijn,4111,,Sophiapromenade,14,3344PM,Hendrik-Ido-Ambacht,51.8351599,4.6468024
+node:2375029075,node,HEMA,HEMA,HEMA,,,,,,,52.0744299,4.6583645
+node:2387975370,node,Dirk,Dirk,Dirk,,,,,,,51.8596376,4.3746599
+node:2411525866,node,ALDI,ALDI,ALDI,,,Kikkerstraat,4,3171GH,Poortugaal,51.8558214,4.3895956
+node:2411530461,node,PLUS,PLUS,PLUS,,,,,,,51.8568176,4.390891
+node:2411543298,node,Albert Heijn,Albert Heijn,Albert Heijn,,,,,,,51.8510814,4.3689513
+node:2418857545,node,Albert Heijn,Albert Heijn,Albert Heijn,1034,,Achterom,42,3311KC,Dordrecht,51.8122725,4.6667771
+node:2432335353,node,Dirk,Dirk,Dirk,,,Bergweg,91,3037ED,Rotterdam,51.9386434,4.4792884
+node:2441319993,node,LIDL,Lidl,Lidl,,,van Brederodestraat,19,2681JA,Monster,52.0299897,4.1825835
+node:2444876568,node,ALDI,ALDI,ALDI,,,,,,,51.6895511,4.2128854
+node:2461393315,node,PLUS,PLUS,PLUS 't Lam,377,,Dubbelsteynlaan West,86-92,3319EM,Dordrecht,51.7942364,4.7033527
+node:2462550413,node,PLUS,PLUS,PLUS Vogelplein,509,,Vogelplein,18,3312GP,Dordrecht,51.8106411,4.6845564
+node:2495787081,node,LIDL,Lidl,Lidl,,,Nobellaan,20,2641XR,Pijnacker,52.0263363,4.4257884
+node:2498595537,node,HEMA,HEMA,HEMA,,,,,,,51.9140175,4.1004964
+node:2498783451,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Hooigracht,85,2312KP,Leiden,52.1597304,4.4970911
+node:2508494905,node,PLUS,PLUS,PLUS,,,Rakkerweg,15,3233CX,Oostvoorne,51.9136996,4.1020718
+node:2521758083,node,ALDI,ALDI,ALDI,,,Dubbeldamseweg Zuid,72,3314JA,Dordrecht,51.8059037,4.6753805
+node:2521758096,node,Dirk,Dirk,Dirk,,,Meentpassage,14,3353HH,Papendrecht,51.8258665,4.6846333
+node:2521758108,node,LIDL,Lidl,Lidl,,,Van Oldenbarneveltplein,29,3317EP,Dordrecht,51.7919161,4.6635759
+node:2521758116,node,LIDL,Lidl,Lidl,,,Pearl Buck-erf,22,3315BA,Dordrecht,51.7976116,4.7263146
+node:2521758126,node,LIDL,Lidl,Lidl,,,Karel Doormanlaan,63,3333AK,Zwijndrecht,51.8101907,4.6373936
+node:2521758137,node,LIDL,Lidl,Lidl,,,Overtoompassage,1,3353HE,Papendrecht,51.8254163,4.6857685
+node:2521758149,node,Dirk,Dirk,Dirk,,,Van Oldenbarneveltplein,50,3317ER,Dordrecht,51.7918449,4.6643433
+node:2524610789,node,Zeeman,Zeeman,Zeeman,,,,,,,51.8655764,4.3550001
+node:2547266728,node,Xenos,Xenos,Xenos,,,,,,,52.0370124,4.3150294
+node:2551542440,node,Zeeman,Zeeman,Zeeman,,,Dorpsweg,14d,3235AG,Rockanje,51.8747366,4.0694968
+node:2553176807,node,Zeeman,Zeeman,Zeeman,,,,,,,52.1767391,4.5052588
+node:2558794637,node,Dirk,Dirk,Dirk,,,Prof Mulderslaan,11,4731BR,Oudenbosch,51.5886963,4.5441464
+node:2558794638,node,LIDL,Lidl,Lidl,,,Prof Mulderslaan,33,4731BR,Oudenbosch,51.5883279,4.544189
+node:2589814366,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Westerwater,2,2651JN,Berkel en Rodenrijs,51.9940587,4.4749412
+node:2589816827,node,Zeeman,Zeeman,Zeeman,,,Westerwater,32,2651JN,Berkel en Rodenrijs,51.9950486,4.4762461
+node:2589817074,node,Xenos,Xenos,Xenos,,,Westerwater,38,2651JN,Berkel en Rodenrijs,51.9952503,4.4763286
+node:2589818519,node,HEMA,HEMA,HEMA,,,Westerwater,9,2651JN,Berkel en Rodenrijs,51.9943484,4.4752119
+node:2590914320,node,Kruidvat,Kruidvat,Kruidvat,2410,,Frederik Hendriklaan,117,2582BX,'s-Gravenhage,52.0932913,4.2761115
+node:2590916952,node,Zeeman,Zeeman,Zeeman,,,Prins Willemstraat,13,2584HR,'s-Gravenhage,52.1032494,4.2770252
+node:2590939628,node,Kruidvat,Kruidvat,Kruidvat,7862,,Keizerstraat,331,2584BG,'s-Gravenhage,52.103673,4.2764393
+node:2590940053,node,Albert Heijn,Albert Heijn,Albert Heijn,1595,,Keizerstraat,342,2584BP,'s-Gravenhage,52.1042267,4.2762462
+node:2590947179,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Willem de Zwijgerlaan,51,2582EG,'s-Gravenhage,52.0908707,4.2738102
+node:2591815532,node,ALDI,ALDI,ALDI,,,Zuidplashof,2,2743CR,Waddinxveen,52.0372992,4.6362734
+node:2592604413,node,Kruidvat,Kruidvat,Kruidvat,7641,,Kerkstraat,16;18,2651CE,Berkel en Rodenrijs,51.9934668,4.4772397
+node:2592760672,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Rozenoord,2,2651XN,Berkel en Rodenrijs,51.9814368,4.4609031
+node:2593045816,node,Kruidvat,Kruidvat,Kruidvat,7362,,de Vlashoeck,40,2661LM,Bergschenhoek,51.9886814,4.501773
+node:2595427577,node,LIDL,Lidl,Lidl,,,Multatuliweg,67,2624CE,Delft,51.9929875,4.3596733
+node:2595428521,node,Kruidvat,Kruidvat,Kruidvat,6413,,Troelstralaan,69,2624ET,Delft,51.9972276,4.3514313
+node:2597968524,node,PLUS,PLUS,PLUS Van Leeuwen,,,Leeuwenberg,1,2635GD,Den Hoorn,52.0009311,4.3303337
+node:2599506925,node,Kruidvat,Kruidvat,Kruidvat,7253,,Bastiaansplein,13,2611DC,Delft,52.008995,4.3647459
+node:2599511544,node,Albert Heijn,Albert Heijn,Albert Heijn,1852,,Choorstraat,35,2611JE,Delft,52.0130927,4.3582842
+node:2599516600,node,Kruidvat,Kruidvat,Kruidvat,6637,,Brabantse Turfmarkt,79-81,2611CM,Delft,52.0104917,4.3602526
+node:2599749183,node,Zeeman,Zeeman,Zeeman,,,Oude Kustlijn,127,2496SK,'s-Gravenhage,52.041932,4.3707057
+node:2599778967,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Oude Kustlijn,82,2496SE,'s-Gravenhage,52.0412979,4.3694755
+node:2599780422,node,HEMA,HEMA,HEMA,,,Oude Kustlijn,90,2496SE,'s-Gravenhage,52.0415064,4.3698023
+node:2602906444,node,Kruidvat,Kruidvat,Kruidvat,,,Samanthagang,188,2719CL,Zoetermeer,52.0433297,4.4770136
+node:2602915932,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Samanthagang,64,2719CK,Zoetermeer,52.0436478,4.4766579
+node:2605339882,node,Kruidvat,Kruidvat,Kruidvat,7443,,Petuniatuin,7,2724NA,Zoetermeer,52.0636539,4.5151429
+node:2606682964,node,Kruidvat,Kruidvat,Kruidvat,7987,,Middelwaard,9:12,2716CW,Zoetermeer,52.056228,4.468984
+node:2607105297,node,Kruidvat,Kruidvat,Kruidvat,7927,,Broekwegzijde,135;137,2725PD,Zoetermeer,52.071614,4.4940571
+node:2607106393,node,Zeeman,Zeeman,Zeeman,,,Kentgensplein,14,2717HS,Zoetermeer,52.0667165,4.4788128
+node:2607116385,node,LIDL,Lidl,Lidl,,,Van 't Hoffplein,2,2725EA,Zoetermeer,52.0719814,4.4950804
+node:2607132200,node,LIDL,Lidl,Lidl,,,Titus Brandsmahove,70,2717TH,Zoetermeer,52.0661246,4.478519
+node:2607133373,node,Kruidvat,Kruidvat,Kruidvat,7439,,Kentgensplein,9,2717HS,Zoetermeer,52.0665241,4.4783355
+node:2607518977,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Van Stolberglaan,23,2713ES,Zoetermeer,52.0531655,4.4846629
+node:2607519981,node,Zeeman,Zeeman,Zeeman,,,Promenade,261,2711BS,Zoetermeer,52.0612819,4.4917063
+node:2607520219,node,Kruidvat,Kruidvat,Kruidvat,6351,,Burgemeester van Leeuwenpassage,28,2711JV,Zoetermeer,52.0610041,4.4850108
+node:2607533329,node,Zeeman,Zeeman,Zeeman,,,Dorpsstraat,79,2712AD,Zoetermeer,52.0561062,4.4972632
+node:2607534873,node,Kruidvat,Kruidvat,Kruidvat,6580,,Dorpsstraat,89,2712AE,Zoetermeer,52.0559107,4.497687
+node:2608610125,node,ALDI,ALDI,ALDI,,,Simon Carmiggelthof,108,2492JM,'s-Gravenhage,52.0650929,4.4022154
+node:2608621932,node,HEMA,HEMA,HEMA,,,Simon Carmiggelthof,35,2492JR,'s-Gravenhage,52.0649293,4.4016547
+node:2608631394,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Simon Carmiggelthof,55,2492JR,'s-Gravenhage,52.0648309,4.4021519
+node:2608723582,node,Dirk,Dirk,Dirk,,,Simon Carmiggelthof,258,2492JN,'s-Gravenhage,52.0649754,4.4024491
+node:2609909766,node,LIDL,Lidl,Lidl,,,Standerdmolen,1,2317NZ,Leiden,52.1756951,4.5069941
+node:2610205652,node,Kruidvat,Kruidvat,Kruidvat,2623,,Binnenwegplein,12,3012KA,Rotterdam,51.9181776,4.4785003
+node:2610216679,node,Kruidvat,Kruidvat,Kruidvat,6299,,Hoogstraat,177B,3011PM,Rotterdam,51.9207681,4.4844721
+node:2610219057,node,Zeeman,Zeeman,Zeeman,,,Hoogstraat,196B,3011PV,Rotterdam,51.9203246,4.4832263
+node:2610220419,node,HEMA,HEMA,HEMA,,,Beursplein,2,3011AA,Rotterdam,51.9200789,4.4818376
+node:2610260338,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Coolsingel,47,3012AA,Rotterdam,51.9231275,4.4778373
+node:2610261532,node,Xenos,Xenos,Xenos,,,Karel Doormanstraat,493,3012GH,Rotterdam,51.9177239,4.4766302
+node:2610266222,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Groenendaal,55,3011SN,Rotterdam,51.9220161,4.4936636
+node:2610266820,node,Albert Heijn,Albert Heijn,Albert Heijn,2307,,1e Middellandstraat,56,3014BG,Rotterdam,51.9190216,4.4641459
+node:2610268044,node,Kruidvat,Kruidvat,Kruidvat,6385,,1e Middellandstraat,60,3014BG,Rotterdam,51.9189698,4.4638859
+node:2610273227,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Nieuwe Binnenweg,75,3014GE,Rotterdam,51.9163799,4.4693244
+node:2628403974,node,Albert Heijn,Albert Heijn,Albert Heijn,1081,,Gouden Rijderplein,1,2645EX,Delfgauw,52.0052949,4.3909041
+node:2630367599,node,Albert Heijn,Albert Heijn,Albert Heijn,1605,,Hoefbladplein,4,2643KD,Pijnacker,52.0041027,4.4432056
+node:2630381769,node,HEMA,HEMA,HEMA,,,Ackershof,63,2641BL,Pijnacker,52.0188097,4.4310586
+node:2631764820,node,PLUS,PLUS,PLUS Sabine Zondag,,,Hazelaarplein,1,2641BD,Pijnacker,52.0193458,4.4283934
+node:2631765098,node,Zeeman,Zeeman,Zeeman,,,Oostlaan,12,2641DK,Pijnacker,52.0193319,4.4309757
+node:2635883348,node,LIDL,Lidl,Lidl,,,Paradeplein,13-15,2632GG,Nootdorp,52.0443096,4.3902734
+node:2635884825,node,Zeeman,Zeeman,Zeeman,,,Korte Baan,21,2632GL,Nootdorp,52.0445781,4.3918319
+node:2635885383,node,HEMA,HEMA,HEMA,285,,Korte Baan,31,2632GL,Nootdorp,52.0444273,4.3915156
+node:2635885937,node,LIDL,Lidl,Lidl,,,Paradeplein,17,2632GG,Nootdorp,52.0443258,4.3901502
+node:2646010081,node,HEMA,HEMA,HEMA,,,Struytse Hoeck,91,3224HA,Hellevoetsluis,51.8306398,4.1454165
+node:2646010097,node,Xenos,Xenos,Xenos,,,,,,,51.8315184,4.1469406
+node:2646010422,node,Zeeman,Zeeman,Zeeman,98,,Struytse Hoeck,21,3224HA,Hellevoetsluis,51.8304239,4.1456643
+node:2652217274,node,Kruidvat,Kruidvat,Kruidvat,7019,,Koperwiek,75,2903AD,Capelle aan den IJssel,51.9302691,4.588667
+node:2688950119,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Ridderhof,47,2402EN,Alphen aan den Rijn,52.1438959,4.6748351
+node:2688950124,node,ALDI,ALDI,ALDI,,,Ridderhof,55,2402EN,Alphen aan den Rijn,52.143756,4.6748555
+node:2695310138,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Goudse Rijweg,83,2771AN,Boskoop,52.07814,4.6797679
+node:2695644610,node,Kruidvat,Kruidvat,Kruidvat,6726,,Ambachtsplein,12,2391BD,Hazerswoude-Dorp,52.0971922,4.5921644
+node:2695680374,node,Kruidvat,Kruidvat,Kruidvat,2305,,Koninginneweg,1H,2771DN,Boskoop,52.0740716,4.6583436
+node:2695680713,node,Zeeman,Zeeman,Zeeman,,,Burgemeester Colijnstraat,22C,2771GD,Boskoop,52.0753522,4.6591019
+node:2697853859,node,PLUS,PLUS,PLUS,,,Zuidplaslaan,184,2743CP,Waddinxveen,52.037154,4.6360213
+node:2697946257,node,Albert Heijn,Albert Heijn,Albert Heijn,1068,,Koningin Wilhelminaplein,42,2741EB,Waddinxveen,52.0495966,4.6523872
+node:2702796866,node,HEMA,HEMA,HEMA,,,Koningin Julianaplein,10,2595AA,'s-Gravenhage,52.0813381,4.323494
+node:2703380838,node,Albert Heijn,Albert Heijn,Albert Heijn,1659,,Parkweg,30A,2271AK,Voorburg,52.0677765,4.3626763
+node:2704591576,node,Kruidvat,Kruidvat,Kruidvat,3387,,Theresiastraat,133,2593AG,'s-Gravenhage,52.0859203,4.3367401
+node:2704594315,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Theresiastraat,182,2593AV,'s-Gravenhage,52.0860188,4.3362981
+node:2704598654,node,Zeeman,Zeeman,Zeeman,278,,Theresiastraat,71,2593AA,'s-Gravenhage,52.0837687,4.3318366
+node:2704917115,node,ALDI,ALDI,ALDI,,,Monseigneur van Steelaan,205,2273EM,Voorburg,52.0806124,4.3627961
+node:2704917692,node,Kruidvat,Kruidvat,Kruidvat,6211,,Koningin Julianalaan,235,2273JG,Voorburg,52.0760548,4.3599867
+node:2704917717,node,Zeeman,Zeeman,Zeeman,,,Koningin Julianalaan,239,2273JG,Voorburg,52.0761565,4.3601935
+node:2704918188,node,Albert Heijn,Albert Heijn,Albert Heijn,1109,,Koningin Julianalaan,263,2273JG,Voorburg,52.0756528,4.3594599
+node:2704920956,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Monseigneur van Steelaan,456,2273GC,Voorburg,52.080599,4.3640585
+node:2706275942,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Klaverweide,84,2272BV,Voorburg,52.0857102,4.3728591
+node:2707599888,node,Kruidvat,Kruidvat,Kruidvat,2631,,Herenstraat,34,2282BV,Rijswijk,52.0562863,4.3359355
+node:2707601023,node,Zeeman,Zeeman,Zeeman,,,Herenstraat,62,2282BW,Rijswijk,52.0557725,4.334866
+node:2709937762,node,Zeeman,Zeeman,Zeeman,,,Goeverneurlaan,615,2523CH,'s-Gravenhage,52.0563831,4.3151962
+node:2709963351,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Theresiastraat,145,2593AG,'s-Gravenhage,52.0863497,4.3379465
+node:2710050110,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Het Kleine Loo,270,2592CK,'s-Gravenhage,52.092759,4.3589001
+node:2710058853,node,PLUS,PLUS,PLUS,,,Ursulaland,70,2591HA,'s-Gravenhage,52.096856,4.3628808
+node:2711669970,node,Xenos,Xenos,Xenos,,,Rozemarijn,5,2262AH,Leidschendam,52.0883006,4.3839004
+node:2712923213,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Kerklaan,74,2282CL,Rijswijk,52.0542933,4.3354038
+node:2713008420,node,ALDI,ALDI,ALDI,,,Prins Frederiklaan,203,2263HA,Leidschendam,52.0968082,4.4038523
+node:2713110377,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Hendrik Ravesteijnplein,40,2282GT,Rijswijk,52.0487542,4.3315267
+node:2716118116,node,Kruidvat,Kruidvat,Kruidvat,7775,,Dr H. Colijnlaan,305-307,2283XK,Rijswijk,52.0409622,4.3216646
+node:2716122375,node,Kruidvat,Kruidvat,Kruidvat,2720,,Langstraat,188-190,2242JZ,Wassenaar,52.1426459,4.3954167
+node:2716289917,node,Zeeman,Zeeman,Zeeman,,,Pr Constantijn Promenade,21,2284DL,Rijswijk,52.0364295,4.3151054
+node:2716290022,node,Kruidvat,Kruidvat,Kruidvat,6688,,Pr Constantijn Promenade,3,2284DL,Rijswijk,52.0358713,4.3156297
+node:2717648371,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Veurseweg,18,2252AA,Voorschoten,52.1223598,4.4419719
+node:2717663953,node,Kruidvat,Kruidvat,Kruidvat,2275,,Schoolstraat,64,2251BK,Voorschoten,52.1255905,4.4465812
+node:2718100401,node,Kruidvat,Kruidvat,Kruidvat,6505,,Lange Poten,31,2511CM,'s-Gravenhage,52.0789041,4.3151305
+node:2722170547,node,Kruidvat,Kruidvat,Kruidvat,7168,,Parijsplein,1,2548VL,'s-Gravenhage,52.019793,4.2970568
+node:2722171957,node,LIDL,Lidl,Lidl,,,Parijsplein,3,2548VL,'s-Gravenhage,52.0196332,4.296977
+node:2722488580,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Hofweg,11,2511AA,'s-Gravenhage,52.0782743,4.3128443
+node:2722495391,node,Kruidvat,Kruidvat,Kruidvat,1384,,Grote Marktstraat,38,2511BJ,'s-Gravenhage,52.0767409,4.3121707
+node:2722495711,node,Kruidvat,Kruidvat,Kruidvat,6412,,Venestraat,4,2511AS,'s-Gravenhage,52.0778974,4.3094086
+node:2724260559,node,Dirk,Dirk,Dirk,,,Torenstraat,132A,2513BW,'s-Gravenhage,52.0779827,4.304985
+node:2725972123,node,Kruidvat,Kruidvat,Kruidvat,7893,,Laan van Wateringse Veld,576,2548CL,'s-Gravenhage,52.0309514,4.2873353
+node:2726143499,node,Xenos,Xenos,Xenos,,,Waldorpstraat,188,2521CD,'s-Gravenhage,52.0662897,4.3179169
+node:2726143513,node,HEMA,HEMA,HEMA,,,Waldorpstraat,190,2521CD,'s-Gravenhage,52.0661847,4.3176536
+node:2726146831,node,Kruidvat,Kruidvat,Kruidvat,7063,,Van der Kunstraat,79,2521BR,'s-Gravenhage,52.0662911,4.3188296
+node:2727325704,node,LIDL,Lidl,Lidl,,,Wesselsstraat,500,2572WC,'s-Gravenhage,52.0623638,4.2998255
+node:2727505380,node,Albert Heijn,Albert Heijn,Albert Heijn,1675,,Stationsweg,16,3233CT,Oostvoorne,51.914259,4.1009302
+node:2727505628,node,Kruidvat,Kruidvat,Kruidvat,6177,,Pastorielaan,2,3233CZ,Oostvoorne,51.9141887,4.1022485
+node:2727884168,node,Albert Heijn,Albert Heijn,Albert Heijn,4120,,Hobbemastraat,171,2526JJ,'s-Gravenhage,52.0684353,4.3012552
+node:2728561792,node,ALDI,Aldi,Aldi,,,Planetenlaan,80a,2957SN,Nieuw-Lekkerland,51.8858766,4.680012
+node:2728936894,node,Kruidvat,Kruidvat,Kruidvat,7338,,Dillenburgplein,16,2983CC,Ridderkerk,51.8845521,4.6057654
+node:2729174815,node,Kruidvat,Kruidvat,Kruidvat,6167,,Amerstraat,14,2987CA,Ridderkerk,51.8924147,4.5806403
+node:2729178695,node,LIDL,Lidl,Lidl,,,Amerstraat,2,2987CA,Ridderkerk,51.8927842,4.5809214
+node:2729483927,node,Albert Heijn,Albert Heijn,Albert Heijn,1544,,Apeldoornselaan,266,2573LW,'s-Gravenhage,52.066021,4.2817869
+node:2729491013,node,HEMA,HEMA,HEMA,,,Dierenselaan,193,2573KG,'s-Gravenhage,52.0663288,4.2828006
+node:2729492288,node,Kruidvat,Kruidvat,Kruidvat,7765,,Dierenselaan,226,2573KP,'s-Gravenhage,52.0659726,4.2825609
+node:2729507500,node,Zeeman,Zeeman,Zeeman,,,Dierenselaan,85,2573KC,'s-Gravenhage,52.0668713,4.2850186
+node:2729730694,node,Kruidvat,Kruidvat,Kruidvat,3379,,Baljuwstraat,1,2981DC,Ridderkerk,51.8706463,4.600085
+node:2729766271,node,LIDL,Lidl,Lidl,,,Ridderhof,61,2981ET,Ridderkerk,51.8688041,4.6005629
+node:2729771226,node,Dirk,Dirk,Dirk,,,Havenstraat,9,2984AC,Ridderkerk,51.8709024,4.6042348
+node:2730531598,node,HEMA,HEMA,HEMA,,,Dorpsplein,14a,3235AD,Rockanje,51.8744281,4.068881
+node:2730533575,node,Kruidvat,Kruidvat,Kruidvat,7387,,Dorpsplein,2,3235AD,Rockanje,51.8741756,4.0688027
+node:2730888798,node,Zeeman,Zeeman,Zeeman,1229,,Vliethof,14,2291RX,Wateringen,52.0249358,4.2754057
+node:2730889159,node,Albert Heijn,Albert Heijn,Albert Heijn,1836,,Struyck van Bergenstraat,2,2291RW,Wateringen,52.0246644,4.2760775
+node:2730889410,node,Kruidvat,Kruidvat,Kruidvat,6882,,Plein,28,2291CC,Wateringen,52.0244402,4.2736839
+node:2731056901,node,Kruidvat,Kruidvat,Kruidvat,nnb,,Weimarstraat,88,2562HB,'s-Gravenhage,52.0762803,4.2821611
+node:2731685395,node,Kruidvat,Kruidvat,Kruidvat,7226,,Vijf Meiplein,25,2321BN,Leiden,52.1474654,4.479552
+node:2731753127,node,Kruidvat,Kruidvat,Kruidvat,2615,,Fahrenheitstraat,448,2561DG,'s-Gravenhage,52.0774702,4.2702597
+node:2732137205,node,Kruidvat,Kruidvat,Kruidvat,7611,,Ambachtsgaarde,182,2542EJ,'s-Gravenhage,52.0349586,4.2653425
+node:2732210317,node,Kruidvat,Kruidvat,Kruidvat,2666,,Leyweg,709M,2545GM,'s-Gravenhage,52.0466385,4.2777327
+node:2732212128,node,LIDL,Lidl,Lidl,,,Almeloplein,75,2533AD,'s-Gravenhage,52.0553858,4.2751124
+node:2732220742,node,Kruidvat,Kruidvat,Kruidvat,7282,,Leyweg,940P,2545GV,'s-Gravenhage,52.0482453,4.2770072
+node:2732230827,node,Zeeman,Zeeman,Zeeman,347,,Nobelstraat,52,3231BD,Brielle,51.9007264,4.1633168
+node:2732231908,node,Kruidvat,Kruidvat,Kruidvat,4588,,Nobelstraat,73,3231BB,Brielle,51.9004568,4.163193
+node:2732461343,node,Kruidvat,Kruidvat,Kruidvat,6303,,Markt,18,4841AC,Prinsenbeek,51.5998844,4.7197257
+node:2732570838,node,HEMA,HEMA,HEMA,,,De Savornin Lohmanplein,39B,2566AE,'s-Gravenhage,52.0666545,4.2454369
+node:2732572856,node,LIDL,Lidl,Lidl,,,Alphons Diepenbrockhof,49,2551KH,'s-Gravenhage,52.0592663,4.230621
+node:2732580637,node,Zeeman,Zeeman,Zeeman,,,Alphons Diepenbrockhof,69,2551KJ,'s-Gravenhage,52.058765,4.2311137
+node:2733060299,node,ALDI,ALDI,ALDI,,,Heksenwaag,1,4823JT,Breda,51.6233332,4.7435947
+node:2733067367,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Heksenwaag,2,4823JV,Breda,51.6232677,4.7433727
+node:2733067825,node,HEMA,HEMA,HEMA,,,Heksenwaag,20,4823JV,Breda,51.6227999,4.7442504
+node:2733070337,node,Kruidvat,Kruidvat,Kruidvat,6980,,Heksenwaag,27,4823JT,Breda,51.62299,4.7442642
+node:2733395195,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Thoelaverweg,2,3231KD,Brielle,51.9004103,4.1712131
+node:2733652812,node,Kruidvat,Kruidvat,Kruidvat,6432,,De Stede,12,2543BG,'s-Gravenhage,52.0430718,4.2608869
+node:2733660017,node,LIDL,Lidl,Lidl,,,De Stede,22,2543BG,'s-Gravenhage,52.0439717,4.2594208
+node:2733662292,node,Zeeman,Zeeman,Zeeman,,,De Stede,27,2543BG,'s-Gravenhage,52.0439923,4.2589225
+node:2733914684,node,ALDI,ALDI,ALDI 's-Gravenhage,,,Loosduinse Hoofdstraat,280,2552AN,'s-Gravenhage,52.0533376,4.2356065
+node:2733916970,node,Kruidvat,Kruidvat,Kruidvat,3476,,Loosduinse Hoofdstraat,311,2552AD,'s-Gravenhage,52.0539079,4.2366764
+node:2733916998,node,HEMA,HEMA,HEMA,,,Loosduinse Hoofdstraat,313,2552AD,'s-Gravenhage,52.0538728,4.2365567
+node:2733917056,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Forellendaal,318,2553LM,'s-Gravenhage,52.0481368,4.2364151
+node:2733923533,node,Zeeman,Zeeman,Zeeman,,,Loosduinse Hoofdstraat,601,2552AE,'s-Gravenhage,52.0529928,4.233245
+node:2734660223,node,Kruidvat,Kruidvat,Kruidvat,6133,,Händelplein,13,2151NL,Nieuw-Vennep,52.2713491,4.619913
+node:2734782569,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Kalslagerring,25,2151TA,Nieuw-Vennep,52.2626437,4.6193159
+node:2734787496,node,Zeeman,Zeeman,Zeeman,,,Venneperhof,48,2151AZ,Nieuw-Vennep,52.2645622,4.6317043
+node:2734789638,node,Kruidvat,Kruidvat,Kruidvat,6179,,De Symfonie,61,2151ME,Nieuw-Vennep,52.264204,4.6321574
+node:2734790080,node,HEMA,HEMA,HEMA,,,De Symfonie,63,2151ME,Nieuw-Vennep,52.2643311,4.6323147
+node:2735416801,node,Kruidvat,Kruidvat,Kruidvat,3158,,Raadhuisplein,7,3181CE,Rozenburg,51.9056094,4.2492318
+node:2737139096,node,ALDI,ALDI,ALDI,,,Kastanjelaan,42,3224TJ,Hellevoetsluis,51.8258481,4.1521928
+node:2737702550,node,Kruidvat,Kruidvat,Kruidvat,4723,,Struytse Hoeck,336,3223DE,Hellevoetsluis,51.8332524,4.1452242
+node:2740258129,node,Kruidvat,Kruidvat,Kruidvat,7878,,Dijkstraat,107,2675AW,Honselersdijk,52.008856,4.2293729
+node:2740293969,node,Kruidvat,Kruidvat,Kruidvat,7071,,De Schoof,65,3341EA,Hendrik-Ido-Ambacht,51.8489926,4.6441952
+node:2740294379,node,LIDL,Lidl,Lidl,,,De Schoof,68,3341EB,Hendrik-Ido-Ambacht,51.8499732,4.6451571
+node:2740465480,node,Dirk,Dirk,Dirk,,,Sophiapromenade,78,3344PM,Hendrik-Ido-Ambacht,51.8348655,4.6456982
+node:2740816935,node,PLUS,PLUS,PLUS Paul Schipper,284,,Thorbeckelaan,1,2805CA,Gouda,52.0216447,4.7095308
+node:2741691025,node,ALDI,ALDI,ALDI,,,Hof van Holland,144,3332EH,Zwijndrecht,51.8220125,4.6499489
+node:2741693333,node,Kruidvat,Kruidvat,Kruidvat,3328,,Hof van Holland,27,3332EH,Zwijndrecht,51.8234155,4.6510833
+node:2741696788,node,Zeeman,Zeeman,Zeeman,,,Hof van Holland,69,3332EH,Zwijndrecht,51.8223496,4.6500231
+node:2741696958,node,Xenos,Xenos,Xenos,,,Dollard,74,3332EE,Zwijndrecht,51.8236405,4.6510654
+node:2741750996,node,Zeeman,Zeeman,Zeeman,,,Burgemeester Jansenlaan,155,3331HG,Zwijndrecht,51.822738,4.6381213
+node:2742041080,node,Kruidvat,Kruidvat,Kruidvat,6268,,Oudeland,134,3335VJ,Zwijndrecht,51.8190969,4.6100257
+node:2742449003,node,Albert Heijn,Albert Heijn,Albert Heijn Heenvliet,,,Molenweg,5,3227AR,Oudenhoorn,51.829263,4.1902702
+node:2743114920,node,Kruidvat,Kruidvat,Kruidvat,7657,,Sterrenhof,22,3204AT,Spijkenisse,51.8419968,4.3235212
+node:2743115326,node,Kruidvat,Kruidvat,Kruidvat,6416,,Zeestraat,22,2681CM,Monster,52.0230112,4.1702947
+node:2743118512,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Molenstraat,46,2681BS,Monster,52.0233966,4.1715934
+node:2743136437,node,LIDL,Lidl,Lidl,,,Sterrenhof,6,3204AT,Spijkenisse,51.8419511,4.3238839
+node:2744866759,node,HEMA,HEMA,HEMA,,,Middenbaan,36,2991CT,Barendrecht,51.8538878,4.5410557
+node:2744867083,node,Zeeman,Zeeman,Zeeman,,,Middenbaan,38,2991CT,Barendrecht,51.8539929,4.5409672
+node:2744870365,node,Kruidvat,Kruidvat,Kruidvat,1040,,Middenbaan,76,2991CT,Barendrecht,51.8552207,4.5389462
+node:2744871145,node,Albert Heijn,Albert Heijn,Albert Heijn,1526,,Middenbaan,97,2991CS,Barendrecht,51.8558786,4.536973
+node:2745081403,node,Dirk,Dirk,Dirk,,,Muziekplein,5,2992GH,Barendrecht,51.854168,4.522746
+node:2745148845,node,Zeeman,Zeeman,Zeeman,,,Van Beuningenhaven,11,2993EH,Barendrecht,51.8468227,4.4987244
+node:2745153332,node,Kruidvat,Kruidvat,Kruidvat,6306,,Van Beuningenhaven,22,2993EH,Barendrecht,51.8474415,4.4991529
+node:2745154093,node,HEMA,HEMA,HEMA,,,Van Beuningenhaven,26,2993EH,Barendrecht,51.8476707,4.4995809
+node:2745155241,node,LIDL,Lidl,Lidl,,,Van Beuningenhaven,32,2993EH,Barendrecht,51.8476144,4.4998217
+node:2745402321,node,Albert Heijn,Albert Heijn,Albert Heijn,1381,,Zomerakker,105,3206TL,Spijkenisse,51.833206,4.3189252
+node:2745418620,node,PLUS,PLUS,PLUS Meeuw,,,Winterakker,25,3206TG,Spijkenisse,51.8335209,4.320659
+node:2745419159,node,HEMA,HEMA,HEMA,,,Winterakker,26,3206TG,Spijkenisse,51.8332989,4.3204369
+node:2745420128,node,Zeeman,Zeeman,Zeeman,341,,Winterakker,28,3206TG,Spijkenisse,51.8333157,4.3206213
+node:2745423565,node,Kruidvat,Kruidvat,Kruidvat,7671,,Rozemarijndonk,33,3206PM,Spijkenisse,51.8282656,4.3268898
+node:2747978111,node,LIDL,Lidl,Lidl,,,Hadewychplaats,18,3207KG,Spijkenisse,51.8340102,4.3618769
+node:2748003451,node,Kruidvat,Kruidvat,Kruidvat,7313,,Hadewychplaats,40,3207KG,Spijkenisse,51.8335835,4.3622689
+node:2748007043,node,Kruidvat,Kruidvat,Kruidvat,7697,,Vlinderveen,434,3205EM,Spijkenisse,51.832775,4.3442418
+node:2748031261,node,Zeeman,Zeeman,Zeeman,,,Hadewychplaats,98,3207KG,Spijkenisse,51.8331906,4.3622105
+node:2748049889,node,Xenos,Xenos,Xenos,,,Patijnenburg,2,2671JD,Naaldwijk,51.9916974,4.204091
+node:2748057267,node,Dirk,Dirk,Dirk,,,De Tuinen,66,2671NX,Naaldwijk,51.9931639,4.2051899
+node:2749456448,node,Kruidvat,Kruidvat,Kruidvat,7174,,Van Eesterenplein,136,3315KV,Dordrecht,51.8031264,4.71691
+node:2749457746,node,Zeeman,Zeeman,Zeeman,,,Van Eesterenplein,201,3315KW,Dordrecht,51.8033638,4.7167342
+node:2749458398,node,HEMA,HEMA,HEMA,,,Van Eesterenplein,250,3315KW,Dordrecht,51.8032453,4.7158795
+node:2749935614,node,Dirk,Dirk,Dirk,,,Heereweg,246,2161BR,Lisse,52.2590668,4.5529595
+node:2749938477,node,HEMA,HEMA,HEMA,,,Blokhuis,45,2161EV,Lisse,52.2602664,4.5586643
+node:2749938787,node,Kruidvat,Kruidvat,Kruidvat,3182,,Blokhuis,51,2161EV,Lisse,52.2608365,4.5592103
+node:2750559856,node,Hoogvliet,Hoogvliet,Hoogvliet,,,van Geeststraat,31,2692AC,'s-Gravenzande,52.0017499,4.1595771
+node:2750568557,node,Kruidvat,Kruidvat,Kruidvat,2640,,Langestraat,58,2691BJ,'s-Gravenzande,52.0024681,4.1617233
+node:2750744853,node,Albert Heijn,Albert Heijn,Albert Heijn,1366,,Oudelandstraat,16,2691CE,'s-Gravenzande,52.0003396,4.1641856
+node:2751627836,node,Kruidvat,Kruidvat,Kruidvat,7325,,Pearl Buck-erf,77,3315BA,Dordrecht,51.7979353,4.7256631
+node:2752335131,node,Zeeman,Zeeman,Zeeman,,,Nieuwstraat,11,3201EC,Spijkenisse,51.8491506,4.326429
+node:2752343000,node,Xenos,Xenos,Xenos,,,Breestoep,4,3201EH,Spijkenisse,51.8489621,4.3271732
+node:2754077588,node,ALDI,ALDI,ALDI,,,Hazersweg,27a,3253XE,Ouddorp,51.8047149,3.9320682
+node:2754141504,node,Kruidvat,Kruidvat,Kruidvat,3913,,Dorpstienden,6,3253AS,Ouddorp,51.8101643,3.9343072
+node:2756477312,node,PLUS,PLUS,PLUS Van Luijk,,,Boomvliet,4,3247KG,Dirksland,51.7474382,4.1058071
+node:2756943825,node,Kruidvat,Kruidvat,Kruidvat,4049,,Prins Hendrikstraat,255,3151AK,Hoek van Holland,51.9775152,4.1301108
+node:2756944502,node,Zeeman,Zeeman,Zeeman,1009,,Prins Hendrikstraat,283,3151AK,Hoek van Holland,51.9782448,4.1294737
+node:2756946355,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Prins Hendrikstraat,382,3151AW,Hoek van Holland,51.9777455,4.1286673
+node:2756949796,node,HEMA,HEMA,HEMA,,,Rietdijkstraat,74A,3151GK,Hoek van Holland,51.9783505,4.130172
+node:2756983829,node,ALDI,ALDI,ALDI,,,Langeweg,113,3245KG,Sommelsdijk,51.7511127,4.1591905
+node:2756993015,node,HEMA,HEMA,HEMA,,,Beneden Zandpad,17,3241GA,Middelharnis,51.7604928,4.1570232
+node:2757003359,node,Kruidvat,Kruidvat,Kruidvat,7298,,Westdijk,22,3241GV,Middelharnis,51.7599289,4.164209
+node:2757016418,node,Zeeman,Zeeman,Zeeman,1135,,Zandpad,36,3241GX,Middelharnis,51.7603889,4.1608869
+node:2757032977,node,PLUS,PLUS,PLUS Slingerland,,,Kerkepad,7,3241CH,Middelharnis,51.7594103,4.163906
+node:2757965035,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Langestraat,5,3295BJ,'s-Gravendeel,51.7787386,4.61726
+node:2757969680,node,Zeeman,Zeeman,Zeeman,,,Langestraat,9,3295BJ,'s-Gravendeel,51.7784006,4.6173026
+node:2758648273,node,Kruidvat,Kruidvat,Kruidvat,7738,,Dabbehof,22,3255XN,Oude-Tonge,51.6899136,4.2129398
+node:2760334788,node,LIDL,Lidl,Lidl,,,Máximaplein,2,3297CX,Puttershoek,51.8061564,4.5698224
+node:2760392459,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Pieter Repelaerstraat,63,3297BL,Puttershoek,51.8057221,4.5682226
+node:2760392911,node,Kruidvat,Kruidvat,Kruidvat,7202,,Pieter Repelaerstraat,66;68,3297BM,Puttershoek,51.8055073,4.5685749
+node:2761248663,node,PLUS,PLUS,PLUS,,,Kerkstraat,35,3264AH,Nieuw-Beijerland,51.8114328,4.3394973
+node:2762438391,node,Zeeman,Zeeman,Zeeman,,,Lekkenburg,11a,2804XA,Gouda,52.0325146,4.7043785
+node:2762444876,node,LIDL,Lidl,Lidl,,,Ruigenburg,2a,2804VT,Gouda,52.0323322,4.7033755
+node:2762451855,node,Kruidvat,Kruidvat,Kruidvat,3468,,Gildenburg,74,2804VK,Gouda,52.0316321,4.7032963
+node:2762677061,node,HEMA,HEMA,HEMA,,,Kade,1,4731KR,Oudenbosch,51.5914539,4.5251203
+node:2762848650,node,Kruidvat,Kruidvat,Kruidvat,7712,,St. Janstraat,79,4741AN,Hoeven,51.5815435,4.5845607
+node:2763997432,node,PLUS,PLUS,PLUS,,,Bètaplein,22,2321KS,Leiden,52.1456744,4.4939172
+node:2764674836,node,PLUS,PLUS,PLUS de Heester,,,Vuurdoornlaan,10,2803BB,Gouda,52.0251339,4.6955687
+node:2764835038,node,Kruidvat,Kruidvat,Kruidvat,7695,,In de Fuik,70,3192HD,Hoogvliet Rotterdam,51.850413,4.3681953
+node:2765012143,node,Dirk,Dirk,Dirk,,,Binnenban,265,3191CG,Hoogvliet Rotterdam,51.8654364,4.3563246
+node:2765015210,node,Xenos,Xenos,Xenos,,,Binnenban,6,3191CH,Hoogvliet Rotterdam,51.8663405,4.354094
+node:2765451494,node,HEMA,HEMA,HEMA,,,Strawinskiplein,22,3161WG,Rhoon,51.8564986,4.4202045
+node:2767224680,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Kerkstraat,18,3291AL,Strijen,51.7440023,4.55312
+node:2768281613,node,PLUS,PLUS,PLUS,,,Dokter H. de Vriesplein,14,4241BW,Arkel,51.8641022,4.9927382
+node:2768383932,node,Kruidvat,Kruidvat,Kruidvat,7378,,Ambachtsplein,203,3068GV,Rotterdam,51.965171,4.5704973
+node:2768385519,node,LIDL,Lidl,Lidl,,,Ambachtsplein,30,3068GV,Rotterdam,51.9649134,4.5710353
+node:2769961754,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Hof van Portland,12,3162WJ,Rhoon,51.857935,4.4720426
+node:2769968899,node,Kruidvat,Kruidvat,Kruidvat,7416,,Hof van Portland,4,3162WJ,Rhoon,51.8581188,4.4724546
+node:2770763304,node,Kruidvat,Kruidvat,Kruidvat,7339,,Binnenhof,11,3069KV,Rotterdam,51.9605486,4.5338047
+node:2770802951,node,ALDI,ALDI,ALDI,,,Binnenhof,39,3069KV,Rotterdam,51.9603388,4.5323951
+node:2770805586,node,Kruidvat,Kruidvat,Kruidvat,7741,,Hesseplaats,433,3069EA,Rotterdam,51.9624041,4.5509364
+node:2770815810,node,HEMA,HEMA,HEMA,,,Binnenhof,92,3069KV,Rotterdam,51.9603282,4.5333649
+node:2770970854,node,Kruidvat,Kruidvat,Kruidvat,7504,,Doctor Kuyperkade,11,3142GB,Maassluis,51.9220795,4.255038
+node:2771036348,node,Dirk,Dirk,Dirk,,,Nieuwe Ommoordseweg,4,3068BT,Rotterdam,51.9582423,4.5449958
+node:2772739559,node,LIDL,Lidl,Lidl,,,Rembrandtlaan,25,3141HH,Maassluis,51.918214,4.2625379
+node:2773633716,node,Albert Heijn,Albert Heijn,Albert Heijn,1039,,dr. Wiardi Beckmansingel,10,3132CX,Vlaardingen,51.9094339,4.3161845
+node:2773646714,node,Kruidvat,Kruidvat,Kruidvat,7709,,dr. Wiardi Beckmansingel,63,3132CM,Vlaardingen,51.9091243,4.3175137
+node:2773647241,node,ALDI,ALDI,ALDI,,,dr. Wiardi Beckmansingel,67,3132CM,Vlaardingen,51.909101,4.3170048
+node:2774027485,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Breestraat,130,2311CX,Leiden,52.1570015,4.4919905
+node:2776769984,node,PLUS,PLUS,PLUS Van Biene,,,Voorstraat,34,3286AX,Klaaswaal,51.7696039,4.4447322
+node:2777777457,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Beijersehof,19,3262VR,Oud-Beijerland,51.8203136,4.4047765
+node:2777792829,node,Kruidvat,Kruidvat,Kruidvat,3638,,Oost-Voorstraat,24,3262JE,Oud-Beijerland,51.8256546,4.4120365
+node:2777830845,node,Xenos,Xenos,Xenos,,,Oostdijk,41,3261KC,Oud-Beijerland,51.826547,4.4135182
+node:2777864415,node,LIDL,Lidl,Lidl,,,Polderlaan,6,3261ZA,Oud-Beijerland,51.8107124,4.4341534
+node:2778359344,node,PLUS,PLUS,PLUS,,,G.A. Soetemanweg,101,3195TC,Pernis Rotterdam,51.8880371,4.3893892
+node:2778925924,node,PLUS,PLUS,PLUS,,,Rehobothplein,1,3281XV,Numansdorp,51.7300172,4.4346901
+node:2778976596,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Weth. Van der Veldenweg,8,3281AN,Numansdorp,51.729712,4.4399291
+node:2780053979,node,Kruidvat,Kruidvat,Kruidvat,2763,,Veerplein,132B,3131CN,Vlaardingen,51.9098605,4.3398172
+node:2780062163,node,Xenos,Xenos,Xenos,,,Kuiperstraat,27,3131CH,Vlaardingen,51.9092324,4.3423323
+node:2780069548,node,Dirk,Dirk,Dirk,,,Gedempte Biersloot,7,3131HJ,Vlaardingen,51.911977,4.3427889
+node:2780438759,node,ALDI,ALDI,ALDI,,,van Hogendorplaan,43,3135BC,Vlaardingen,51.9185309,4.3575726
+node:2780442399,node,Kruidvat,Kruidvat,Kruidvat,6294,,van Hogendorplaan,915,3135BK,Vlaardingen,51.9178765,4.3591245
+node:2782288428,node,Kruidvat,Kruidvat,Kruidvat,7035,,De Loper,36,3136CN,Vlaardingen,51.9308493,4.3467735
+node:2782291009,node,Zeeman,Zeeman,Zeeman,,,De Loper,46,3136CN,Vlaardingen,51.9311802,4.3465635
+node:2782291152,node,HEMA,HEMA,HEMA,,,De Loper,47,3136CM,Vlaardingen,51.9311751,4.3463916
+node:2783885985,node,Kruidvat,Kruidvat,Kruidvat,2887,,Marinus Bolkplein,26,3067AK,Rotterdam,51.9412179,4.5480959
+node:2783894821,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Marinus Bolkplein,4,3067AK,Rotterdam,51.9418839,4.5476374
+node:2784356944,node,Kruidvat,Kruidvat,Kruidvat,7576,,Puccinipassage,21,2901GK,Capelle aan den IJssel,51.9180275,4.5662951
+node:2784461411,node,LIDL,Lidl,Lidl,,,Koningin Wilhelminalaan,73,4205ES,Gorinchem,51.8406452,4.965306
+node:2784618701,node,HEMA,HEMA,HEMA,,,Mia van IJperenplein,10,3065JK,Rotterdam,51.9287396,4.5470934
+node:2785117331,node,Dirk,Dirk,Dirk,,,Amsteldiep,1,2904EA,Capelle aan den IJssel,51.9357298,4.6027487
+node:2785130592,node,Kruidvat,Kruidvat,Kruidvat,6236,,Amsteldiep,24,2904EC,Capelle aan den IJssel,51.9361748,4.6026376
+node:2785133840,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Amsteldiep,45,2904EB,Capelle aan den IJssel,51.9362788,4.6023446
+node:2785269335,node,Kruidvat,Kruidvat,Kruidvat,7263,,Korte Poolsterstraat,15,3067LZ,Rotterdam,51.9482788,4.5552516
+node:2785388592,node,Dirk,Dirk,Dirk,,,Brouwersdijk,30,3314GR,Dordrecht,51.8031908,4.6584482
+node:2785472681,node,Kruidvat,Kruidvat,Kruidvat,6392,,Hof van Spaland,16,3121CB,Schiedam,51.9350625,4.3770661
+node:2785476724,node,HEMA,HEMA,HEMA,,,Hof van Spaland,35,3121CA,Schiedam,51.9346782,4.3750491
+node:2785479175,node,Zeeman,Zeeman,Zeeman,,,Hof van Spaland,44,3121CB,Schiedam,51.9349754,4.3759453
+node:2785482005,node,LIDL,Lidl,Lidl,,,Hof van Spaland,68,3121CC,Schiedam,51.9351234,4.3748283
+node:2785839658,node,HEMA,HEMA,HEMA,,,Koperwiek,32,2903AE,Capelle aan den IJssel,51.9293931,4.5900341
+node:2785844781,node,Xenos,Xenos,Xenos,,,Koperwiek,87,2903AD,Capelle aan den IJssel,51.9306206,4.5895209
+node:2786151960,node,Zeeman,Zeeman,Zeeman,,,Hoogstraat,21,4201CA,Gorinchem,51.8302058,4.9762593
+node:2786523215,node,LIDL,Lidl,Lidl,,,Dieselstraat,100,3112KC,Schiedam,51.9188049,4.415097
+node:2786720410,node,Kruidvat,Kruidvat,Kruidvat,6890,,Wolphaertsbocht,7,3082AA,Rotterdam,51.8945354,4.4667904
+node:2787977933,node,Xenos,Xenos,Xenos,,,Lange Tiendeweg,10,2801KH,Gouda,52.011161,4.7122089
+node:2787979860,node,Kruidvat,Kruidvat,Kruidvat,7384,,Nieuwe-Marktpassage,14,2801HV,Gouda,52.0137623,4.7119601
+node:2787982607,node,HEMA,HEMA,HEMA,,,Kleiweg,20,2801GH,Gouda,52.01355,4.7099486
+node:2787985164,node,Zeeman,Zeeman,Zeeman,,,Wijdstraat,35,2801KB,Gouda,52.0109688,4.7100193
+node:2787988320,node,Kruidvat,Kruidvat,Kruidvat,2593,,Kleiweg,77,2801GD,Gouda,52.0144971,4.7096209
+node:2788120277,node,LIDL,Lidl,Lidl,,,Vuurplaat,340,3071AR,Rotterdam,51.9043686,4.503484
+node:2788123038,node,Kruidvat,Kruidvat,Kruidvat,7377,,Vuurplaat,461;463,3071AR,Rotterdam,51.9050781,4.5035429
+node:2788164732,node,Dirk,Dirk,Dirk,,,Hellevoetstraat,2,3081NP,Rotterdam,51.8953507,4.4872311
+node:2788562104,node,Dirk,Dirk,Dirk van der Broek,,,Plein 1953,31,3086ED,Rotterdam,51.8741565,4.4684437
+node:2788566190,node,Kruidvat,Kruidvat,Kruidvat,7388,,Plein 1953,50;51;52;53,3086EE,Rotterdam,51.8741585,4.4691287
+node:2788842253,node,Zeeman,Zeeman,Zeeman,,,Slinge,449,3085ES,Rotterdam,51.8736093,4.485672
+node:2788935386,node,Kruidvat,Kruidvat,Kruidvat,7872,,Picassopassage,29;31;33,2907ME,Capelle aan den IJssel,51.9535036,4.5841137
+node:2789046472,node,Zeeman,Zeeman,Zeeman,,,Burgemeester Baumannlaan,185,3042AD,Rotterdam,51.9348755,4.4284139
+node:2789046529,node,PLUS,PLUS,PLUS,,,Burgemeester Baumannlaan,187,3042AD,Rotterdam,51.934695,4.4284808
+node:2789047020,node,HEMA,HEMA,HEMA,,,Burgemeester Baumannlaan,199,3042AD,Rotterdam,51.9342448,4.4286784
+node:2789050553,node,Dirk,Dirk,Dirk,,,Jan Steenstraat,31,3042AL,Rotterdam,51.9364412,4.4284225
+node:2789244873,node,LIDL,Lidl,Lidl,,,Mgr Nolenslaan,600,3119ER,Schiedam,51.9214857,4.3894634
+node:2789356428,node,Kruidvat,Kruidvat,Kruidvat,7379,,Nieuwe Passage,12,3111EG,Schiedam,51.9154202,4.4001822
+node:2789357053,node,Zeeman,Zeeman,Zeeman,1067,,Nieuwe Passage,16,3111EG,Schiedam,51.9154608,4.4005003
+node:2789358077,node,Kruidvat,Kruidvat,Kruidvat,7639,,Lange Kerkstraat,32,3111NP,Schiedam,51.9180042,4.4007315
+node:2790971009,node,Albert Heijn,Albert Heijn,Albert Heijn,2303,,Paul Krugerstraat,220,3072GS,Rotterdam,51.8988894,4.4968582
+node:2791206442,node,Albert Heijn,Albert Heijn,Albert Heijn Home Shop Center,,,Abraham van Stolkweg,74,3041JA,Rotterdam,51.9267117,4.4359368
+node:2791298360,node,Kruidvat,Kruidvat,Kruidvat,7279,,Oude Watering,271,3077RG,Rotterdam,51.8925548,4.5690946
+node:2791299197,node,Zeeman,Zeeman,Zeeman,,,Oude Watering,287,3077RG,Rotterdam,51.8923478,4.5684388
+node:2791493286,node,Kruidvat,Kruidvat,Kruidvat,6335,,Keizerswaard,70,3078AM,Rotterdam,51.8864911,4.5486788
+node:2791629187,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Nieuwe Gouwe O.Z.,2d,2801SB,Gouda,52.0167201,4.6927107
+node:2793065553,node,Kruidvat,Kruidvat,Kruidvat,4120,,Den Bogerd,1B,3371AM,Hardinxveld-Giessendam,51.8271547,4.8335389
+node:2793067041,node,HEMA,HEMA,HEMA,,,Peulenstraat,225,3371AM,Hardinxveld-Giessendam,51.8275824,4.8335337
+node:2793067690,node,Dirk,Dirk,Dirk,,,Den Bogerd,24,3371AM,Hardinxveld-Giessendam,51.8263498,4.8329399
+node:2793069473,node,Zeeman,Zeeman,Zeeman,,,Den Bogerd,4,3371AM,Hardinxveld-Giessendam,51.8268273,4.8334835
+node:2793288769,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Juliana van Stolbergstraat,93,3372CJ,Hardinxveld-Giessendam,51.8237664,4.8793446
+node:2793577715,node,PLUS,PLUS,PLUS van den Boogaard,285,,Constantijn Huygensstraat,110,2802LZ,Gouda,52.0055216,4.7017572
+node:2795390892,node,Albert Heijn,Albert Heijn,Albert Heijn,4051,,De Smidse,16,2841XW,Moordrecht,51.9868925,4.6692532
+node:2795391011,node,Kruidvat,Kruidvat,Kruidvat,7478,,Kerklaan,17;19,2841XH,Moordrecht,51.9868972,4.6696623
+node:2796096756,node,HEMA,HEMA,HEMA,,,Bagijnhof,15,3311KE,Dordrecht,51.8127687,4.6671907
+node:2798487887,node,LIDL,Lidl,Lidl,,,Nieuwe Binnenweg,362,3023ET,Rotterdam,51.9118522,4.4538588
+node:2798745853,node,PLUS,PLUS,PLUS,,,Dirk IV-plein,8,4223NJ,Hoornaar,51.8786672,4.9479611
+node:2799986190,node,HEMA,HEMA,HEMA,,,Reigerhof,145,2914KE,Nieuwerkerk aan den IJssel,51.9680209,4.6187085
+node:2799997683,node,ALDI,ALDI,ALDI,,,Hoofdweg-Zuid,64c,2912EE,Nieuwerkerk aan den IJssel,51.9611992,4.590169
+node:2800002478,node,Kruidvat,Kruidvat,Kruidvat,7303,,Reigerhof,92,2914KD,Nieuwerkerk aan den IJssel,51.9684517,4.6185993
+node:2804877706,node,Kruidvat,Kruidvat,Kruidvat,7017,,Middenmolenplein,102,2807GZ,Gouda,52.0107672,4.7450145
+node:2804896485,node,Dirk,Dirk,Dirk,,,Poldermolenplein,27,2807GX,Gouda,52.0105629,4.7452484
+node:2804926076,node,Albert Heijn,Albert Heijn,Albert Heijn,1579,,Middenmolenplein,64,2807GZ,Gouda,52.0113663,4.7436911
+node:2805486369,node,LIDL,Lidl,Lidl,,,Slaak,36,3061CS,Rotterdam,51.9241865,4.4991722
+node:2806536065,node,PLUS,PLUS,PLUS Versteeg-Meerkerk,,,Raadhuisplein,6,4231BZ,Meerkerk,51.9209168,4.9956541
+node:2807206215,node,Albert Heijn,Albert Heijn,Albert Heijn,4189,,Prinsengracht,32,4233EW,Ameide,51.9552559,4.9624754
+node:2807630218,node,Zeeman,Zeeman,Zeeman,1080,,Zuidhaven,171b,4761CW,Zevenbergen,51.6437162,4.6025872
+node:2807644825,node,Albert Heijn,Albert Heijn,Albert Heijn,,,,,,,51.6436977,4.6052951
+node:2808043115,node,Kruidvat,Kruidvat,Kruidvat,3395,,Kolfstraat,12;14,3311XL,Dordrecht,51.8147038,4.6682904
+node:2808043766,node,Xenos,Xenos,Xenos,,,Visstraat,14,3311KX,Dordrecht,51.8138428,4.6658376
+node:2808044528,node,Zeeman,Zeeman,Zeeman,,,Kolfstraat,16,3311XL,Dordrecht,51.8146251,4.6684009
+node:2809504001,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Dreef,2,4311AK,Bruinisse,51.660385,4.0932588
+node:2810136569,node,Kruidvat,Kruidvat,Kruidvat,7781,,Voorstraat,26;28,4791HN,Klundert,51.6633693,4.5335841
+node:2812230367,node,Kruidvat,Kruidvat,Kruidvat,7375,,Crooswijkseweg,109,3034HH,Rotterdam,51.9308044,4.4922769
+node:2813914638,node,Kruidvat,Kruidvat,Kruidvat,6327,,Kaaistraat,28,4651BN,Steenbergen,51.5865116,4.3168978
+node:2813931022,node,HEMA,HEMA,HEMA,,,Blauwstraat,54,4651GD,Steenbergen,51.5864263,4.3193673
+node:2814033228,node,Albert Heijn,Albert Heijn,Albert Heijn,2223,,Bergweg,228,3035BP,Rotterdam,51.9344647,4.4751137
+node:2814042613,node,Kruidvat,Kruidvat,Kruidvat,7956,,Noordmolenstraat,34,3035RK,Rotterdam,51.9314147,4.4829935
+node:2814047281,node,Dirk,Dirk,Dirk,,,Zwart Janstraat,41A,3035AL,Rotterdam,51.9330904,4.4791444
+node:2814070372,node,Zeeman,Zeeman,Zeeman,93,,Noordmolenstraat,74,3035RM,Rotterdam,51.9320692,4.4812697
+node:2814200706,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Westvoorstraat,50,4671CE,Dinteloord,51.6360501,4.3701888
+node:2814200754,node,Kruidvat,Kruidvat,Kruidvat,7436,,Westvoorstraat,52,4671CE,Dinteloord,51.6359774,4.3700893
+node:2819291211,node,PLUS,PLUS,PLUS Tom Vlig,,,Ganzerikplein,329,3053EA,Rotterdam,51.9590084,4.4721352
+node:2820595197,node,Kruidvat,Kruidvat,Kruidvat,3433,,Kerkstraat,21,2411AA,Bodegraven,52.0852876,4.7469212
+node:2820601493,node,HEMA,HEMA,HEMA,,,Raadhuisplein,4b,2411BD,Bodegraven,52.0859593,4.746862
+node:2820601763,node,Zeeman,Zeeman,Zeeman,,,Kerkstraat,41,2411AA,Bodegraven,52.0853852,4.7464277
+node:2821411736,node,ALDI,ALDI,ALDI,,,Argonautenweg,14,3054RP,Rotterdam,51.9588519,4.493839
+node:2821438382,node,Dirk,Dirk,Dirk,,,Bergse Dorpsstraat,103B,3054GC,Rotterdam,51.957877,4.4946204
+node:2821449361,node,Kruidvat,Kruidvat,Kruidvat,7613,,Streksingel,69A,3054HB,Rotterdam,51.9579742,4.4953452
+node:2821566179,node,Kruidvat,Kruidvat,Kruidvat,6718,,Molenvlietbrink,307,3448HT,Woerden,52.076942,4.8624652
+node:2821753804,node,PLUS,PLUS,PLUS Kevin van Dam,,,Van Beethovensingel,4,3055JJ,Rotterdam,51.9600923,4.5037665
+node:2821754576,node,Kruidvat,Kruidvat,Kruidvat,7386,,Van Beethovensingel,52,3055JK,Rotterdam,51.9612566,4.5048247
+node:2821956900,node,ALDI,ALDI,ALDI,,,Oudemolensedijk,9a,4793TE,Fijnaart,51.645825,4.452093
+node:2831264482,node,Kruidvat,Kruidvat,Kruidvat,3310,,Kerkbuurt,84,3361BK,Sliedrecht,51.8202944,4.7735164
+node:2831301248,node,Albert Heijn,Albert Heijn,Albert Heijn,8509,,Burgemeester Winklerplein,24,3362AA,Sliedrecht,51.8219603,4.777799
+node:2838128045,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Raadhuisplein,116,2922AK,Krimpen aan den IJssel,51.9143413,4.5896343
+node:2838144037,node,Kruidvat,Kruidvat,Kruidvat,7308,,Raadhuisplein,55b,2922AG,Krimpen aan den IJssel,51.9154272,4.5892703
+node:2838144650,node,Albert Heijn,Albert Heijn,Albert Heijn,8660,,Raadhuisplein,58a,2922AH,Krimpen aan den IJssel,51.915879,4.5885692
+node:2838302140,node,LIDL,Lidl,Lidl,,,De Brink,1,2925VP,Krimpen aan den IJssel,51.9229622,4.6226562
+node:2838313830,node,Kruidvat,Kruidvat,Kruidvat,6138,,De Korf,22,2924AH,Krimpen aan den IJssel,51.9225114,4.6107712
+node:2838528025,node,Kruidvat,Kruidvat,Kruidvat,6225,,De Markt,114,2931EC,Krimpen aan de Lek,51.8938584,4.62868
+node:2840275265,node,Kruidvat,Kruidvat,Kruidvat,7866,,Raadhuisplein,31,2941BS,Lekkerkerk,51.8963852,4.6827316
+node:2840277719,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Kerkweg,100,2941BP,Lekkerkerk,51.900275,4.6839914
+node:2842317717,node,Kruidvat,Kruidvat,Kruidvat,4162,,Noordplein,27,2371DA,Roelofarendsveen,52.2015471,4.6328375
+node:2846916657,node,Kruidvat,Kruidvat,Kruidvat,4758,,Cortgene,4c,2951ED,Alblasserdam,51.8622591,4.6571506
+node:2846917252,node,Zeeman,Zeeman,Zeeman,,,Raadhuisplein,9,2951GS,Alblasserdam,51.8620481,4.6573628
+node:2848589520,node,PLUS,PLUS,PLUS van Holten,941,,Sportlaan,1,2951HL,Alblasserdam,51.8678043,4.6648788
+node:2848874098,node,LIDL,Lidl,Lidl,,,Raadhuisstraat,1,4844AA,Terheijden,51.6429757,4.7530423
+node:2849535151,node,HEMA,HEMA,HEMA,,,Marktstraat,27A,4921BE,Made,51.6789198,4.7926732
+node:2849537217,node,Kruidvat,Kruidvat,Kruidvat,3859,,Marktstraat,3,4921BE,Made,51.6775937,4.7928965
+node:2849539060,node,Zeeman,Zeeman,Zeeman,1031,,Marktstraat,34,4921BG,Made,51.679248,4.7929759
+node:2849794371,node,Kruidvat,Kruidvat,Kruidvat,7943,,Lange Voort,2R,2341KA,Oegstgeest,52.1859513,4.4706978
+node:2850925114,node,Albert Heijn,Albert Heijn,Albert Heijn,1373,,Cellebroedersstraat,1,2871AS,Schoonhoven,51.9467013,4.8586918
+node:2850937915,node,Kruidvat,Kruidvat,Kruidvat,0728,,Lopikerstraat,27,2871BT,Schoonhoven,51.9463672,4.8532196
+node:2850953250,node,HEMA,HEMA,HEMA,,,Haven,54,2871CP,Schoonhoven,51.9452371,4.8515096
+node:2850963222,node,Zeeman,Zeeman,Zeeman,,,Lopikerstraat,81,2871BW,Schoonhoven,51.9461613,4.8561753
+node:2851430895,node,Kruidvat,Kruidvat,Kruidvat,7525,,Groenendaal,34,3441BD,Woerden,52.0857579,4.8826864
+node:2851433736,node,Albert Heijn,Albert Heijn,Albert Heijn,1439,,Wagenstraat,24,3441BM,Woerden,52.0848737,4.8855173
+node:2851436566,node,Zeeman,Zeeman,Zeeman,,,Voorstraat,47,3441CE,Woerden,52.0866037,4.8856273
+node:2851436680,node,Kruidvat,Kruidvat,Kruidvat,2712,,Voorstraat,48,3441CN,Woerden,52.0861965,4.8858603
+node:2853627376,node,LIDL,Lidl,Lidl,,,Wilgenplein,2,2951EM,Alblasserdam,51.8648386,4.6585652
+node:2856277216,node,Albert Heijn,Albert Heijn,Albert Heijn,1630,,Zeilmakerstraat,2,2222AA,Katwijk,52.2021353,4.4276182
+node:2856609150,node,Kruidvat,Kruidvat,Kruidvat,0523,,Meentpassage,29,3353HH,Papendrecht,51.8262453,4.6842251
+node:2856884997,node,Kruidvat,Kruidvat,Kruidvat,7703,,Hoornesplein,"15,17",2221BC,Katwijk,52.2056927,4.4195475
+node:2857750912,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Middelwaard,93,2716CW,Zoetermeer,52.0566481,4.4688383
+node:2860711050,node,Kruidvat,Kruidvat,Kruidvat,6174,,Jan van Goijenstraat,14,3351JN,Papendrecht,51.8362775,4.6850704
+node:2872630368,node,Zeeman,Zeeman,Zeeman,,,La Fontaineplein,2,3446BX,Woerden,52.0864933,4.9048382
+node:2872630408,node,Kruidvat,Kruidvat,Kruidvat,6188,,La Fontaineplein,20,3446BX,Woerden,52.0860212,4.9048827
+node:2877478289,node,Albert Heijn,Albert Heijn,Albert Heijn,1508,,Herenhof,74,2402DN,Alphen aan den Rijn,52.1514594,4.6604157
+node:2877478455,node,Kruidvat,Kruidvat,Kruidvat,7974,,Herenhof,10,2402DM,Alphen aan den Rijn,52.1510018,4.6619163
+node:2877492080,node,HEMA,HEMA,HEMA,,,Herenhof,84,2402DN,Alphen aan den Rijn,52.1511085,4.6603353
+node:2878378968,node,PLUS,PLUS,PLUS,,,Dorpsstraat,152,3481ER,Harmelen,52.0906429,4.9579396
+node:2882448414,node,LIDL,Lidl,Lidl,,,Bosplein,1,2224GB,Katwijk,52.1972162,4.4113313
+node:2884341978,node,Kruidvat,Kruidvat,Kruidvat,4200,,Badstraat,2,2225BM,Katwijk,52.2041431,4.3955787
+node:2887987959,node,Kruidvat,Kruidvat,Kruidvat,7933,,Visserijkade,2,2225TV,Katwijk,52.2047068,4.407512
+node:2893189272,node,Kruidvat,Kruidvat,Kruidvat,7023,,Ridderhof,26,2402EN,Alphen aan den Rijn,52.1442658,4.6745667
+node:2893191744,node,LIDL,Lidl,Lidl,,,Ouvertureweg,81,2402DT,Alphen aan den Rijn,52.1492938,4.659358
+node:2893907080,node,Kruidvat,Kruidvat,Kruidvat,7988,,Stevensbloem,189,2331JC,Leiden,52.1516674,4.4525371
+node:2894352682,node,Kruidvat,Kruidvat,Kruidvat,7144,,Vliet Noordzijde,32,2231GN,Rijnsburg,52.1914377,4.442971
+node:2894352730,node,Albert Heijn,Albert Heijn,Albert Heijn,8581,,Anjelierenstraat,36,2231GT,Rijnsburg,52.1919893,4.4427711
+node:2894427503,node,PLUS,PLUS,PLUS Romijn,,,Hallehuis,1A,3471EC,Kamerik,52.1116052,4.8936408
+node:2901789555,node,Kruidvat,Kruidvat,Kruidvat,7517,,Stationsplein,218,2312AR,Leiden,52.1649019,4.4823317
+node:2901791632,node,Xenos,Xenos,Xenos,,,Hoge Rijndijk,313B,2382AP,Zoeterwoude,52.1382438,4.5487902
+node:2902517093,node,Kruidvat,Kruidvat,Kruidvat,4863,,Van Mandersloostraat,39,2406CB,Alphen aan den Rijn,52.1298631,4.6634103
+node:2902517696,node,Albert Heijn,Albert Heijn,Albert Heijn,,,De Aarhof,61,2406BT,Alphen aan den Rijn,52.1296104,4.6655263
+node:2902525615,node,HEMA,HEMA,HEMA,,,De Aarhof,62,2406BT,Alphen aan den Rijn,52.1294614,4.6651746
+node:2902525668,node,Xenos,Xenos,Xenos,,,Van Mandersloostraat,64,2406CE,Alphen aan den Rijn,52.1297726,4.6638188
+node:2902526567,node,Zeeman,Zeeman,Zeeman,,,De Aarhof,7,2406BT,Alphen aan den Rijn,52.1293257,4.6648413
+node:2906013901,node,ALDI,ALDI,ALDI,,,Laakweg,126,2521SC,'s-Gravenhage,52.0675386,4.3304573
+node:2907537826,node,Zeeman,Zeeman,Zeeman,,,Merwestraat,6,4251CR,Werkendam,51.814581,4.8950522
+node:2909926264,node,PLUS,PLUS,PLUS,,,Burgemeester Krijgsmangeerde,7,4942AV,Raamsdonksveer,51.7012248,4.8808619
+node:2910412989,node,Kruidvat,Kruidvat,Kruidvat,4766,,Vrijheidstraat,1,4941DX,Raamsdonksveer,51.6946567,4.8732216
+node:2910414039,node,Zeeman,Zeeman,Zeeman,,,Hoofdstraat,14,4941DC,Raamsdonksveer,51.6957478,4.8740192
+node:2910418948,node,HEMA,HEMA,HEMA,,,Heereplein,5,4941DD,Raamsdonksveer,51.6948196,4.8737098
+node:2910419930,node,Albert Heijn,Albert Heijn,Albert Heijn,,,het Anker,7,4941RG,Raamsdonksveer,51.6962554,4.872943
+node:2910438454,node,Dirk,Dirk,Dirk,,,Dorpsringweg,2,2211ED,Noordwijkerhout,52.2627159,4.4937546
+node:2910447556,node,LIDL,Lidl,Lidl,,,Dorpsstraat,4,2211GC,Noordwijkerhout,52.2634337,4.4932298
+node:2910632410,node,Kruidvat,Kruidvat,Kruidvat,4405,,Dorpsstraat,6a,2211GC,Noordwijkerhout,52.2632586,4.4931724
+node:2911646625,node,LIDL,Lidl,Lidl,,,Rederijkersplein,7,2203GB,Noordwijk,52.2417993,4.4510709
+node:2913095467,node,PLUS,PLUS,PLUS,,,Hoofdstraat,110,2861AT,Bergambacht,51.9363513,4.7829618
+node:2913105451,node,Kruidvat,Kruidvat,Kruidvat,7317,,H.B. Nederburghplein,6,2861AV,Bergambacht,51.9332461,4.783366
+node:2914255891,node,Kruidvat,Kruidvat,Kruidvat,3891,,de Biezen,6,3401GD,IJsselstein,52.022297,5.0277621
+node:2916578186,node,LIDL,Lidl,Lidl,,,Baronie,86,2404XH,Alphen aan den Rijn,52.1349914,4.6498608
+node:2916578196,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Baronie,88,2404XH,Alphen aan den Rijn,52.134997,4.6496509
+node:2916993972,node,Xenos,Xenos,Xenos,,,Haarlemmerstraat,170A,2312GG,Leiden,52.1603464,4.4938655
+node:2916995538,node,Kruidvat,Kruidvat,Kruidvat,6207,,Haarlemmerstraat,70,2312GC,Leiden,52.1608358,4.4890372
+node:2917710326,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Bonnikeplein,2,2201XA,Noordwijk,52.2298318,4.4410513
+node:2918534829,node,Kruidvat,Kruidvat,Kruidvat,2372,,Hoofdstraat,60,2202GB,Noordwijk,52.2431752,4.4318438
+node:2918536295,node,Xenos,Xenos,Xenos,,,Hoofdstraat,94,2202GA,Noordwijk,52.2432997,4.4305673
+node:2920823147,node,PLUS,PLUS,PLUS Vergeer,,,De Wetering,9,2935BS,Ouderkerk aan den IJssel,51.9350209,4.6358589
+node:2922247736,node,Kruidvat,Kruidvat,Kruidvat,7935,,Kopermolen,15,2317PA,Leiden,52.1763488,4.5060376
+node:2932709005,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Julianastraat,45,2405CG,Alphen aan den Rijn,52.1279865,4.6615122
+node:2938742620,node,Zeeman,Zeeman,Zeeman,,,Winkelhof,28,2353TS,Leiderdorp,52.1628057,4.5328656
+node:2938742685,node,Albert Heijn,Albert Heijn,Albert Heijn,1402,,Winkelhof,29,2353TS,Leiderdorp,52.1631062,4.5325065
+node:2938745440,node,Dirk,Dirk,Dirk,,,Winkelhof,56,2353TV,Leiderdorp,52.1628574,4.5317293
+node:2938746203,node,Kruidvat,Kruidvat,Kruidvat,6434,,Winkelhof,73,2353TV,Leiderdorp,52.1632258,4.5322957
+node:2938746584,node,HEMA,HEMA,HEMA,,,Winkelhof,85,2353TZ,Leiderdorp,52.1635608,4.5324513
+node:2938993358,node,HEMA,HEMA,HEMA,,,P.A. de Kok-plein,107,3318JW,Dordrecht,51.7859562,4.6768824
+node:2938993710,node,Kruidvat,Kruidvat,Kruidvat,6283,,P.A. de Kok-plein,134,3318JW,Dordrecht,51.7847633,4.6767243
+node:2938993728,node,LIDL,Lidl,Lidl,,,P.A. de Kok-plein,127,3318JW,Dordrecht,51.784875,4.6765006
+node:2938999509,node,Zeeman,Zeeman,Zeeman,,,P.A. de Kok-plein,95,3318JW,Dordrecht,51.7861563,4.6768948
+node:2939497522,node,Kruidvat,Kruidvat,Kruidvat,6548,,Hoofdstraat,245,2171BD,Sassenheim,52.2276722,4.5239672
+node:2939501819,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Koetsiersweg,7,2171NL,Sassenheim,52.2214556,4.5113529
+node:2939614860,node,Albert Heijn,Albert Heijn,Albert Heijn,1456,,Voorhavenkwartier,68,2171HZ,Sassenheim,52.2272767,4.5249315
+node:2941079418,node,Albert Heijn,Albert Heijn,Albert Heijn,4105,,Laan van Ouderzorg,28,2352HV,Leiderdorp,52.1587075,4.5274463
+node:2941665438,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Slangenburg,5,3328DN,Dordrecht,51.7744295,4.6750293
+node:2944636745,node,PLUS,PLUS,PLUS Rehorst,,,Dorpsstraat,9,2441CE,Nieuwveen,52.1980617,4.7568185
+node:2961109101,node,ALDI,ALDI,ALDI,,,Westkanaalweg,100,2461EJ,Ter Aar,52.1683794,4.7111981
+node:2961109465,node,HEMA,HEMA,HEMA,,,Westkanaalweg,113B,2461EK,Ter Aar,52.166583,4.7095257
+node:2961113351,node,Dirk,Dirk,Dirk,,,Essenlaan,2A,,Ter Aar,52.1668684,4.7087924
+node:2965085775,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Grote Marktstraat,55A,2511BH,'s-Gravenhage,52.0765906,4.3130487
+node:2982331900,node,PLUS,PLUS,PLUS,,,Simon van Capelweg,153,2431AE,Noorden,52.1647436,4.8296703
+node:2992171024,node,Kruidvat,Kruidvat,Kruidvat,7212,,Kolfbaan,60,2421BD,Nieuwkoop,52.1501456,4.778195
+node:2992177569,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Reghthuysplein,3,2421BE,Nieuwkoop,52.1505357,4.7790139
+node:2992180096,node,HEMA,HEMA,HEMA,,,Kolfbaan,8,2421BD,Nieuwkoop,52.1501033,4.7783977
+node:3000324816,node,Kruidvat,Kruidvat,Kruidvat,7046,,Korte Havenstraat,12,3421AG,Oudewater,52.0226564,4.872648
+node:3000329610,node,PLUS,PLUS,PLUS Heijmans,,,Joostenplein,35,3421TC,Oudewater,52.0250193,4.8675198
+node:3000338447,node,HEMA,HEMA,HEMA,,,Donkere Gaard,9,3421AS,Oudewater,52.0233065,4.8715621
+node:3001151109,node,Albert Heijn,Albert Heijn,Albert Heijn,8783,,Boslaan,40,3417AB,Montfoort,52.0472267,4.9513674
+node:3002651417,node,PLUS,PLUS,PLUS,,,Oranje-Nassaustraat,1,3405XH,Benschop,52.0081166,4.9790479
+node:3002728184,node,Kruidvat,Kruidvat,Kruidvat,7961,,Rolafweg Noord,55,3411BJ,Lopik,51.9747086,4.949157
+node:3012065041,node,HEMA,HEMA,HEMA,,,Koningshoek,93044,3144BA,Maassluis,51.927402,4.2397186
+node:3028035426,node,Kruidvat,Kruidvat,Kruidvat,7113,,Hoofdstraat,60,2678CL,De Lier,51.9745481,4.2497492
+node:3028035497,node,HEMA,HEMA,HEMA,,,Hoofdstraat,77,2678CG,De Lier,51.9748593,4.2499682
+node:3039688272,node,Kruidvat,Kruidvat,Kruidvat,7881,,Miereakker,24,2811BB,Reeuwijk,52.0457207,4.7254828
+node:3051809237,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Dijkstraat,102,2675AZ,Honselersdijk,52.0084646,4.229261
+node:3079886340,node,Zeeman,Zeeman,Zeeman,,,,,,,51.7915377,4.653427
+node:3079886343,node,Kruidvat,Kruidvat,Kruidvat,7324,,Admiraalsplein,160,3317BC,Dordrecht,51.7911481,4.6539859
+node:3115678139,node,Kruidvat,Kruidvat,Kruidvat,3522,,Zuidplein Hoog,175,3083BJ,Rotterdam,51.8867345,4.4897323
+node:3115678310,node,Xenos,Xenos,Xenos,,,,,,,51.8878817,4.4915345
+node:3115678313,node,Zeeman,Zeeman,Zeeman,,,,,,,51.8873477,4.4905734
+node:3116686578,node,Albert Heijn,Albert Heijn,Albert Heijn,1670,,Grotemarkt,98,3011PA,Rotterdam,51.9202016,4.4872081
+node:3123841265,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Stationsplein,75,2515BX,'s-Gravenhage,52.070692,4.3222606
+node:3131096236,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Lindenburghlaan,1,4651TM,Steenbergen,51.5872111,4.3142728
+node:3148741980,node,Zeeman,Zeeman,Zeeman,,,,,,,52.1611577,4.4880449
+node:3180383125,node,Dirk,Dirk,Dirk,,,dr. Wiardi Beckmansingel,3,3132CL,Vlaardingen,51.9103111,4.3179322
+node:3226400477,node,ALDI,ALDI,ALDI,,,,,,,51.5883117,4.3170944
+node:3356884672,node,HEMA,HEMA,HEMA,,,,,,,51.9008324,4.1646584
+node:3362253779,node,PLUS,PLUS,PLUS,,,,,,,51.8930843,4.1626869
+node:3439263543,node,HEMA,HEMA,HEMA,,,,,,,52.0610003,4.4894798
+node:3460479230,node,Xenos,Xenos,Xenos,,,Grote Marktstraat,64,2511BJ,'s-Gravenhage,52.0776379,4.3144777
+node:3479454457,node,Albert Heijn,Albert Heijn,Albert Heijn,,,,,,,51.9040517,4.5051037
+node:3487998787,node,Albert Heijn,Albert Heijn,Albert Heijn,1196,,W.H. van Leeuwenlaan,1,2613ZE,Delft,52.0139159,4.3428483
+node:3499002806,node,LIDL,Lidl,Lidl,,,Promenade,91,2741NL,Waddinxveen,52.0401284,4.6508983
+node:3517208617,node,LIDL,Lidl,Lidl,,,Bergweg,26,3036BA,Rotterdam,51.9402823,4.4795554
+node:3577090940,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Laan op Zuid,1190,3071AC,Rotterdam,51.9035135,4.5052137
+node:3710782884,node,HEMA,HEMA,HEMA,,,Theresiastraat,133A,2593AG,'s-Gravenhage,52.0859858,4.336908
+node:3726464555,node,Dirk,Dirk,Dirk,,,Cornelis de Wittstraat,84,3311GD,Dordrecht,51.8106339,4.6688385
+node:3736614664,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Molenstraat,17a,4761CJ,Zevenbergen,51.6439889,4.604713
+node:3791760474,node,HEMA,HEMA,HEMA,,,Promenade,3,2741NL,Waddinxveen,52.0416615,4.6508488
+node:3791760510,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Binnendoor,4,2741NP,Waddinxveen,52.0413872,4.6519874
+node:3791760521,node,Zeeman,Zeeman,Zeeman,,,Binnendoor,42,2741NP,Waddinxveen,52.0408363,4.6520695
+node:3791760555,node,Dirk,Dirk,Dirk,,,Promenade,5,2741NL,Waddinxveen,52.0414915,4.6508829
+node:3791760998,node,Kruidvat,Kruidvat,Kruidvat,4880,,Binnendoor,63,2741NP,Waddinxveen,52.0407754,4.6518531
+node:3793249878,node,Zeeman,Zeeman,Zeeman,,,,,,,52.24307,4.4337757
+node:3830923062,node,Albert Heijn,Albert Heijn,Albert Heijn,,,De Markt,317,2931EC,Krimpen aan de Lek,51.8940295,4.6300028
+node:3833596929,node,Xenos,Xenos,Xenos,,,,,,,52.0617518,4.49247
+node:3833597950,node,Zeeman,Zeeman,Zeeman,,,,,,,52.0437878,4.4768331
+node:3833598276,node,HEMA,HEMA,HEMA,,,,,,,52.0429543,4.4775433
+node:3842808370,node,HEMA,HEMA,HEMA,,,Raadhuisplein,56-62,3181CG,Rozenburg,51.9052012,4.2489813
+node:3850011185,node,Zeeman,Zeeman,Zeeman,,,Oosterheemplein,406,2721NG,Zoetermeer,52.0607196,4.5408656
+node:3850093833,node,HEMA,HEMA,HEMA,,,,,,,51.7281289,4.438128
+node:3850093842,node,Kruidvat,Kruidvat,Kruidvat,6769,,Voorstraat,37,3281AT,Numansdorp,51.7280838,4.4378641
+node:3850096159,node,Zeeman,Zeeman,Zeeman,,,,,,,51.7285848,4.4381648
+node:3868141872,node,LIDL,Lidl,Lidl,,,Sportlaan,4b,2806HC,Gouda,52.010236,4.7315585
+node:3869453159,node,PLUS,PLUS,PLUS,,,Prins Willem-Alexanderplein,7,2731EJ,Benthuizen,52.0765819,4.5432406
+node:3890773000,node,PLUS,PLUS,PLUS,,,Oranjeplein,1,3251XE,Stellendam,51.8060633,4.025533
+node:3902037374,node,ALDI,ALDI,ALDI,,,Doortocht,9,2411DS,Bodegraven,52.0835995,4.7424605
+node:3902291710,node,PLUS,PLUS,PLUS,,,Slotplein,16,2902HP,Capelle aan den IJssel,51.9241014,4.5837495
+node:3907319613,node,PLUS,PLUS,PLUS,,,J.A. Tiggelmanstraat,2,3271SG,Mijnsheerenland,51.7991252,4.4926785
+node:3977999019,node,LIDL,Lidl,Lidl,,,Striene,1,3291TZ,Strijen,51.745014,4.5541766
+node:3977999799,node,Kruidvat,Kruidvat,Kruidvat,7602,,Oranjestraat,28a,3291BS,Strijen,51.7425981,4.5554935
+node:3993150676,node,Zeeman,Zeeman,Zeeman,,,,,,,52.2057796,4.4195675
+node:4003955768,node,ALDI,ALDI,ALDI,,,Ebenhaëzerstraat,15,3083RC,Rotterdam,51.8908384,4.479874
+node:4016245183,node,PLUS,PLUS,PLUS Rechtuyt,,,Adam van Vianenstraat,100,2871VV,Schoonhoven,51.9518157,4.8463764
+node:4037121979,node,Kruidvat,Kruidvat,Kruidvat,7937,,Beijerlandse Passage,3,3074RW,Rotterdam,51.8963638,4.5112497
+node:4037122293,node,Dirk,Dirk,Dirk,,,Beijerlandse Passage,7,3074RW,Rotterdam,51.8963561,4.5115308
+node:4039005036,node,Kruidvat,Kruidvat,Kruidvat,6411,,Baronie,14,2404XG,Alphen aan den Rijn,52.1348598,4.6503863
+node:4048801952,node,Hoogvliet,Hoogvliet,Hoogvliet,1,,,,,,51.8606106,4.36681
+node:4048801953,node,Hoogvliet,Hoogvliet,Hoogvliet,2,,,,,,51.8606237,4.3667549
+node:4055427594,node,HEMA,HEMA,HEMA,,,,,,,52.0471306,4.277411
+node:4055427655,node,Xenos,Xenos,Xenos,,,,,,,52.0466824,4.2781425
+node:4055427656,node,Zeeman,Zeeman,Zeeman,,,,,,,52.0494805,4.2746176
+node:4077332426,node,Dirk,Dirk,Dirk,,,,,,,52.1861197,4.4217116
+node:4086376663,node,HEMA,HEMA,HEMA,,,Waterpoort,2A,3417BL,Montfoort,52.0465697,4.9499332
+node:4086376673,node,Kruidvat,Kruidvat,Kruidvat,7838,,Hoogstraat,37,3417HA,Montfoort,52.0453836,4.9479859
+node:4087104259,node,Hoogvliet,Hoogvliet,Hoogvliet,,,,,,,51.8711743,4.3346407
+node:4109450490,node,HEMA,HEMA,HEMA,,,,,,,51.9168616,4.4463433
+node:4133889516,node,Hoogvliet,Hoogvliet,Hoogvliet,,,,,,,51.8626987,4.3752966
+node:4133889517,node,Hoogvliet,Hoogvliet,Hoogvliet,,,,,,,51.8627492,4.3751318
+node:4133889518,node,Hoogvliet,Hoogvliet,Hoogvliet,,,,,,,51.8648714,4.3678916
+node:4147202252,node,HEMA,HEMA,HEMA,,,Willem de Zwijgerlaan,63,2582EH,'s-Gravenhage,52.090904,4.2729095
+node:4149872227,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Theo Mann-Bouwmeesterlaan,9,2597GV,'s-Gravenhage,52.104825,4.3237825
+node:4165211007,node,LIDL,Lidl,Lidl,,,Touwbaan,36,4941LT,Raamsdonksveer,51.6973014,4.8743507
+node:4165745532,node,ALDI,ALDI,ALDI,,,Lusthofstraat,81,3061WL,Rotterdam,51.9248736,4.5101504
+node:4165759291,node,Kruidvat,Kruidvat,Kruidvat,7503,,Lusthofstraat,79,3061WL,Rotterdam,51.9247692,4.5100114
+node:4167435071,node,Zeeman,Zeeman,Zeeman,,,Mathenesserplein,79,3022LD,Rotterdam,51.9174811,4.4448934
+node:4213617956,node,PLUS,PLUS,PLUS Valkzicht,912,,Prof. Waterinklaan,45,3312KM,Dordrecht,51.8003108,4.6794527
+node:4249012616,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Oostwaarts,109,2711BA,Zoetermeer,52.0621665,4.4950259
+node:4307625669,node,Kruidvat,Kruidvat,Kruidvat,7892,,Dorpsstraat,19A,2381EK,Zoeterwoude,52.1209952,4.4967369
+node:4329404832,node,HEMA,HEMA,HEMA,,,Kerkplein,10,2681BB,Monster,52.0224009,4.172134
+node:4347899451,node,Kruidvat,Kruidvat,Kruidvat,7918,,Dorpsstraat,190b,2761AJ,Zevenhuizen,52.0128948,4.5808516
+node:4350113038,node,Kruidvat,Kruidvat,Kruidvat,6129,,Veldesteijn,21,3155SR,Maasland,51.9334746,4.2690265
+node:4354656494,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Schouwburgplein,85,3012CL,Rotterdam,51.92111,4.4725518
+node:4382443576,node,Kruidvat,Kruidvat,Kruidvat,7652,,Korte Brugstraat,2,4871XS,Etten-Leur,51.5860793,4.654635
+node:4408357062,node,Kruidvat,Kruidvat,Kruidvat,7447,,Binnenban,20,3191CH,Hoogvliet Rotterdam,51.8661861,4.3546414
+node:4410427474,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Nieuwe Es,7,4254AW,Sleeuwijk,51.8126168,4.9455091
+node:4442368355,node,PLUS,PLUS,PLUS Schinkel,,,Elzenlaan,1,2612VW,Delft,52.0176485,4.3645879
+node:4459725791,node,Kruidvat,Kruidvat,Kruidvat,7262,,Philipsburgstraat,10,2315ZB,Leiden,52.1659449,4.5074773
+node:4459725814,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Philipsburgstraat,15,2315ZB,Leiden,52.1661656,4.5075855
+node:4469022734,node,HEMA,HEMA,HEMA,,,,,,,51.8303999,4.9747393
+node:4484539479,node,Dirk,Dirk,Dirk,,,Rozemarijndonk,33,3206PM,Spijkenisse,51.8284093,4.3273077
+node:4487588039,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Lijnbaanplein,12,3381EA,Giessenburg,51.851977,4.8868852
+node:4517966568,node,HEMA,HEMA,HEMA outlet,,,,,,,51.8631018,4.6578483
+node:4524297892,node,Xenos,Xenos,Xenos,,,,,,,51.8629802,4.6572165
+node:4533778329,node,Kruidvat,Kruidvat,Kruidvat,6777,,Peppelweg,69,3053GC,Rotterdam,51.9594465,4.4737694
+node:4537649668,node,Kruidvat,Kruidvat,Kruidvat,7975,,Koppelstokstraat,4,2583CE,'s-Gravenhage,52.0968499,4.2699783
+node:4537795014,node,Zeeman,Zeeman,Zeeman,,,,,,,51.8261953,4.683927
+node:4539769714,node,Kruidvat,Kruidvat,Kruidvat,7905,,Eudokiaplein,24,3037BT,Rotterdam,51.9326723,4.4707891
+node:4547843127,node,HEMA,HEMA,HEMA,,,Stationsplein,5B,3013AJ,Rotterdam,51.9244058,4.46926
+node:4559613587,node,HEMA,HEMA,HEMA,,,,,,,51.8486732,4.6438103
+node:4559617317,node,Zeeman,Zeeman,Zeeman,,,,,,,51.8494505,4.6450347
+node:4561827058,node,ALDI,ALDI,ALDI,,,Molenwerfstraat,27,2651CK,Berkel en Rodenrijs,51.9924992,4.4797753
+node:4561827059,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Molenwerfstraat,25,2651CK,Berkel en Rodenrijs,51.9925388,4.4795382
+node:4561827060,node,Hoogvliet,Hoogvliet,Hoogvliet,,,,,,,51.9928138,4.478993
+node:4564103906,node,HEMA,HEMA,HEMA,,,,,,,51.8258215,4.6847053
+node:4564103909,node,Xenos,Xenos,Xenos,,,,,,,51.8261381,4.6839546
+node:4564167686,node,Kruidvat,Kruidvat,Kruidvat,3514,,Lijnbaan,16A,4251CS,Werkendam,51.8144482,4.8960688
+node:4569385354,node,PLUS,PLUS,PLUS,,,Kleijburgplein,9,2957AT,Nieuw-Lekkerland,51.8896951,4.6886548
+node:4575071006,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Dorpsweg,40,3245VC,Sommelsdijk,51.7558498,4.1507974
+node:4576833503,node,HEMA,HEMA,HEMA,,,,,,,52.1916502,4.4412313
+node:4582548801,node,Dirk,Dirk,Dirk,,,Meerkreuk,4,2377VA,Oude Wetering,52.2065,4.6438459
+node:4584367678,node,Albert Heijn,Albert Heijn,Albert Heijn,,,,,,,51.8566206,4.4185929
+node:4593107978,node,LIDL,Lidl,Lidl,,,Graaf Willem II straat,30,2691MW,'s-Gravenzande,52.0019229,4.1628556
+node:4599952761,node,Kruidvat,Kruidvat,Kruidvat,7288,,Provinciepassage,43,2408GT,Alphen aan den Rijn,52.1239696,4.6518501
+node:4612767283,node,Xenos,Xenos,Xenos,,,,,,,52.2271463,4.5237543
+node:4620433128,node,Kruidvat,Kruidvat,Kruidvat,7985,,Dorpsstraat,89,2665BH,Bleiswijk,52.0118343,4.531245
+node:4621161125,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Planetenlaan,35,2957SL,Nieuw-Lekkerland,51.8857027,4.6689924
+node:4623118261,node,Zeeman,Zeeman,Zeeman,,,,,,,52.2276882,4.5242668
+node:4641764899,node,HEMA,HEMA,HEMA,,,,,,,52.2624965,4.4916835
+node:4679558836,node,Xenos,Xenos,Xenos,,,,,,,52.2608819,4.5547325
+node:4686814809,node,Zeeman,Zeeman,Zeeman,,,Plaats,17,2665CM,Bleiswijk,52.0099405,4.5305512
+node:4703468757,node,Kruidvat,Kruidvat,Kruidvat,7931,,Druivengaarde,4,3344PK,Hendrik-Ido-Ambacht,51.8348151,4.6454353
+node:4707227253,node,Zeeman,Zeeman,Zeeman,,,,,,,52.2610035,4.5596604
+node:4750800722,node,Xenos,Xenos,Xenos,,,Nieuwe Passage,9,3111EG,Schiedam,51.9152109,4.4001504
+node:4773229991,node,HEMA,HEMA,HEMA,,,Pieter Repelaerstraat,55,3297BL,Puttershoek,51.8065464,4.5689823
+node:4773274123,node,HEMA,HEMA,HEMA,35,,Grote Marktstraat,57,2511BH,'s-Gravenhage,52.076728,4.3134374
+node:4774194836,node,Kruidvat,Kruidvat,Kruidvat,7244,,Oude Kustlijn,104,2496SJ,'s-Gravenhage,52.0418432,4.370319
+node:4776285524,node,Kruidvat,Kruidvat,Kruidvat,3603,,Oostlaan,21,2641DK,Pijnacker,52.0196021,4.4320049
+node:4778390084,node,Kruidvat,Kruidvat,Kruidvat,7119,,Lange Baan,28,2632GC,Nootdorp,52.0448633,4.3908696
+node:4788614328,node,Dirk,Dirk,Dirk,,,Koningin Julianalaan,4,2251EA,Voorschoten,52.1247678,4.4449301
+node:4790183630,node,Kruidvat,Kruidvat,Kruidvat,2925,,Meent,19,3011JB,Rotterdam,51.9239243,4.4855996
+node:4791262206,node,Kruidvat,Kruidvat,Kruidvat,7018,,Poolsterstraat,46,3067LX,Rotterdam,51.9506006,4.5548722
+node:4791278433,node,Kruidvat,Kruidvat,Kruidvat,7341,,Mathenesserplein,80,3022LD,Rotterdam,51.9174453,4.4448797
+node:4791290679,node,Kruidvat,Kruidvat,Kruidvat,7536,,Schiedamseweg,54,3025AD,Rotterdam,51.9098573,4.4455332
+node:4791299366,node,HEMA,HEMA,HEMA,,,Streksingel,69,3054HB,Rotterdam,51.9578321,4.4956051
+node:4791314060,node,Kruidvat,Kruidvat,Kruidvat,7676,,Maltaplein,15-16,3059XW,Rotterdam,51.9806954,4.5825936
+node:4791365217,node,Kruidvat,Kruidvat,Kruidvat,7792,,Nieuwe Binnenweg,34,3015BA,Rotterdam,51.9162448,4.4699687
+node:4791371058,node,Kruidvat,Kruidvat,Kruidvat,7928,,Goudsesingel,33A,3031EC,Rotterdam,51.9242293,4.4936529
+node:4791391747,node,Kruidvat,Kruidvat,Kruidvat,7605,,Goudsbloemlaan,111,2565CR,'s-Gravenhage,52.0770071,4.2598632
+node:4791395915,node,Kruidvat,Kruidvat,Kruidvat,7754,,Hildo Kroplaan,85,2552XP,'s-Gravenhage,52.0545581,4.2499014
+node:4791396574,node,Kruidvat,Kruidvat,Kruidvat,7238,,Gevers Deynootweg,990-86,2586BZ,'s-Gravenhage,52.1146592,4.2831386
+node:4791547544,node,Kruidvat,Kruidvat,Kruidvat,7895,,Winterakker,12,3206TG,Spijkenisse,51.8332502,4.3199152
+node:4792121400,node,PLUS,PLUS,PLUS,,,Pleinweg,156-172,3083ES,Rotterdam,51.8910848,4.4802567
+node:4808045974,node,ALDI,ALDI,ALDI,,,De Savornin Lohmanplein,29,2566AD,'s-Gravenhage,52.0664465,4.2468846
+node:4822767189,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Krabbendijkestraat,10,3086LW,Rotterdam,51.8746436,4.4670909
+node:4837568779,node,Kruidvat,Kruidvat,Kruidvat,6227,,Herenstraat,92a,2215KK,Voorhout,52.2213111,4.4813603
+node:4876236872,node,Zeeman,Zeeman,Zeeman,1312,,Koningshoek,92297,3144BA,Maassluis,51.9282027,4.2384353
+node:4876236889,node,ALDI,ALDI,ALDI,,,Koningshoek,93046,3144BA,Maassluis,51.9272898,4.2399032
+node:4893764485,node,Kruidvat,Kruidvat,Kruidvat,7577,,Laan van Bol'Es,7;9,3122AE,Schiedam,51.928407,4.3724362
+node:4972578232,node,Dirk,Dirk,Dirk,,,Zuiderterras,162,3083BZ,Rotterdam,51.8849436,4.4893085
+node:4974012128,node,Hoogvliet,Hoogvliet,Hoogvliet,,,,,,,51.8927834,4.5697671
+node:4993062312,node,Dirk,Dirk,Dirk,,,Goudsesingel,19A,3031EB,Rotterdam,51.924208,4.4938982
+node:4993062659,node,Albert Heijn,Albert Heijn,Albert Heijn,,,,,,,51.9247336,4.4878215
+node:4993094012,node,HEMA,HEMA,HEMA,,,Lusthofstraat,101,3061WL,Rotterdam,51.9248631,4.5093042
+node:4993094121,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Lusthofstraat,89,3061WL,Rotterdam,51.9250263,4.5097868
+node:4993094707,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Karel Doormanstraat,398,3012GR,Rotterdam,51.9175043,4.4774554
+node:5012609024,node,PLUS,PLUS,PLUS,,,Laan van Meerdervoort,419G,2563AS,'s-Gravenhage,52.076845,4.270939
+node:5064274319,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Ridderhof,2,2402EN,Alphen aan den Rijn,52.1448897,4.6742198
+node:5083037751,node,Kruidvat,Kruidvat,Kruidvat,7713,,Westkanaalweg,113,2461EK,Ter Aar,52.1668149,4.7091916
+node:5140006511,node,Zeeman,Zeeman,Zeeman,,,Vuurplaat,255,3071AR,Rotterdam,51.9060491,4.5046292
+node:5145927213,node,ALDI,ALDI,ALDI,,,Langestede,4,2543VG,'s-Gravenhage,52.0414289,4.263406
+node:5147994371,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Steijnlaan,106,2571RH,'s-Gravenhage,52.0682756,4.2898381
+node:5230375556,node,Kruidvat,Kruidvat,Kruidvat,2810,,Beneden Zandpad,174,3241GA,Middelharnis,51.7606934,4.1552833
+node:5238580424,node,HEMA,HEMA,HEMA,,,Gantelplein,3,2291CW,Wateringen,52.0243631,4.2754813
+node:5239988354,node,Kruidvat,Kruidvat,Kruidvat,6156,,De Tuinen,68,2671NX,Naaldwijk,51.9930814,4.2052006
+node:5239989341,node,Zeeman,Zeeman,Zeeman,1183,,Langestraat,119,2691BD,'s-Gravenzande,52.0031347,4.1608272
+node:5241817231,node,Albert Heijn,Albert Heijn,Albert Heijn,1273,,Reigerhof,150,2914KE,Nieuwerkerk aan den IJssel,51.9682183,4.6189964
+node:5256369924,node,LIDL,Lidl,Lidl,,,Amsteldiep,27,2904EA,Capelle aan den IJssel,51.9359401,4.6021216
+node:5272692791,node,Zeeman,Zeeman,Zeeman,,,Spuistraat,31A,2511BC,'s-Gravenhage,52.0775866,4.3122043
+node:5272707973,node,Albert Heijn,Albert Heijn,Albert Heijn,1089,,Lorentzplein,76,2522EH,'s-Gravenhage,52.0609837,4.328559
+node:5273984672,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Koningin Julianaplein,104,2595AA,'s-Gravenhage,52.0822274,4.3243217
+node:5275936694,node,Kruidvat,Kruidvat,Kruidvat,6192,,Rustenburgerpad,1,2342CV,Oegstgeest,52.1782093,4.4515753
+node:5335550527,node,Zeeman,Zeeman,Zeeman,,,Picassopassage,29,2907ME,Capelle aan den IJssel,51.953526,4.5841379
+node:5375647572,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Badhuisstraat,401,2584HJ,'s-Gravenhage,52.1027441,4.2784719
+node:5471298155,node,Zeeman,Zeeman,Zeeman,,,,,,,52.1437036,4.3937455
+node:5487019630,node,Kruidvat,Kruidvat,Kruidvat,3905,,Prof van Ginnekenstraat,33-35,4731JX,Oudenbosch,51.5913498,4.5252123
+node:5518904518,node,HEMA,HEMA,HEMA,,,Hoogstraat,90,4251CN,Werkendam,51.8137387,4.8918752
+node:5536255747,node,Kruidvat,Kruidvat,Kruidvat,6194,,De Linie,24,4208DE,Gorinchem,51.8366835,5.0073854
+node:5536255750,node,Albert Heijn,Albert Heijn,Albert Heijn,,,De Linie,54,4208DE,Gorinchem,51.8373329,5.0080456
+node:5536255752,node,HEMA,HEMA,HEMA,,,De Linie,40,4208DE,Gorinchem,51.8373135,5.0073427
+node:5548727965,node,Zeeman,Zeeman,Zeeman,,,Samuel Esmeijerplein,17,3067HP,Rotterdam,51.9403162,4.5487632
+node:5554824521,node,Kruidvat,Kruidvat,Kruidvat,6214,,Liguster,10,2262AC,Leidschendam,52.0886826,4.3859214
+node:5555014934,node,Dirk,Dirk,Dirk,,,Plantageweg,31,2951GN,Alblasserdam,51.8625748,4.6615648
+node:5629500501,node,PLUS,PLUS,PLUS Martin Panis,,,Van Foreestweg,4A,2614CJ,Delft,52.0133641,4.3372665
+node:5648039743,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Otto Reuchlinweg,968,3072MD,Rotterdam,51.9056758,4.4887514
+node:5685246926,node,Kruidvat,Kruidvat,Kruidvat,6175,,Stadhuispassage,2D,3201ES,Spijkenisse,51.8485349,4.3288938
+node:5706257630,node,Zeeman,Zeeman,Zeeman,,,,,,,52.1348236,4.650122
+node:5747118684,node,HEMA,HEMA,HEMA,,,Dorpstienden,33,,Ouddorp,51.808802,3.9339643
+node:5940938874,node,HEMA,HEMA,HEMA,66,,Molslaan,33,2611RJ,Delft,52.0104051,4.3623713
+node:5987549766,node,Dirk,Dirk,Dirk,,,Fazantplein,3,3362BA,Sliedrecht,51.8228783,4.790321
+node:6000309992,node,PLUS,PLUS,PLUS,,,Louwersplein,27,3343RC,Hendrik-Ido-Ambacht,51.8388947,4.6361114
+node:6001351973,node,HEMA,HEMA,HEMA,,,,,,,51.6438024,4.6028384
+node:6011761588,node,LIDL,Lidl,Lidl,,,Griegstraat,275,2625AN,Delft,51.9957469,4.3417105
+node:6093789430,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Burgemeester van Dijkesingel,53,2809RB,Gouda,52.0025874,4.6801093
+node:6473815271,node,HEMA,HEMA,HEMA,,,Duindoorn,16,2262AR,Leidschendam,52.0902163,4.3834626
+node:6503335280,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Soestdijkkade,82,2316RC,Leiden,52.1664579,4.5060488
+node:6762281562,node,LIDL,Lidl,Lidl,,,Korteweg,2,2641GZ,Pijnacker,52.0157809,4.4306288
+node:6909927609,node,Zeeman,Zeeman,Zeeman,,,,,,,51.5903054,4.5262702
+node:6982353678,node,Dirk,Dirk,Dirk,,,1e Middellandstraat,115,3021BD,Rotterdam,51.9186706,4.459835
+node:7018852539,node,ALDI,ALDI,ALDI,,,Schepenenveld,6,2722BR,Zoetermeer,52.0575966,4.508144
+node:7018852543,node,Dirk,Dirk,Dirk,,,Schepenenveld,46,2722BR,Zoetermeer,52.0575959,4.5077423
+node:7117938290,node,Zeeman,Zeeman,Zeeman,,,,,,,52.1516812,4.6600747
+node:7121804006,node,Albert Heijn,Albert Heijn,Albert Heijn,,,,,,,51.9364172,4.4798006
+node:7510012546,node,Kruidvat,Kruidvat,Kruidvat,6251,,Asterlo,24,3085AD,Rotterdam,51.8740882,4.4837924
+node:7607133896,node,LIDL,Lidl,Lidl,,,Amaliaplein,38,2351PV,Leiderdorp,52.1503992,4.5298277
+node:7780160307,node,HEMA,HEMA,HEMA,,,,,,,52.2012329,4.6321516
+node:7900674957,node,Kruidvat,Kruidvat,Kruidvat,6276,,Molenstraat,13,4761CJ,Zevenbergen,51.6442564,4.6052983
+node:7900674962,node,Dirk,Dirk,Dirk,,,Molenstraat,1,4761CJ,Zevenbergen,51.6444243,4.6056673
+node:7920743661,node,Albert Heijn,Albert Heijn,Albert Heijn Home Shop Center,,,Aquamarijnweg,2,2665PB,Bleiswijk,52.0432469,4.5280668
+node:8432201305,node,Albert Heijn,Albert Heijn,Albert Heijn Home Shop Center,,,,,,,51.5664596,4.4876973
+node:8614083728,node,Xenos,Xenos,Xenos,,,Hoogstraat,9,4201CA,Gorinchem,51.8301499,4.9755462
+node:8615010662,node,Albert Heijn,Albert Heijn,Albert Heijn,2225,,Bastiaanpoort,7,2611MC,Delft,52.0093532,4.3644714
+node:8615053511,node,Zeeman,Zeeman,Zeeman,,,Boonsweg,26,3274LH,Heinenoord,51.8185024,4.5241574
+node:8615053515,node,Kruidvat,Kruidvat,Kruidvat,7901,,Boonsweg,30,3274LH,Heinenoord,51.8186021,4.5237548
+node:8650419561,node,PLUS,PLUS,PLUS,,,Nieuwe-Marktpassage,30,2801HV,Gouda,52.0139741,4.7110789
+node:8663876690,node,Xenos,Xenos,Xenos,,,Watermanweg,329,3067GA,Rotterdam,51.9511899,4.5568726
+node:8663876691,node,Xenos,Xenos,Xenos,,,,,,,51.8710839,4.6000275
+node:8663876696,node,Xenos,Xenos,Xenos,,,,,,,51.9281761,4.2404144
+node:8735499717,node,LIDL,Lidl,Lidl,,,Westersingel,49a,2651CM,Berkel en Rodenrijs,51.9953693,4.4745627
+node:9048531985,node,HEMA,HEMA,HEMA,,,Koningshoek,93044,3144BA,Maassluis,51.9276843,4.2393631
+node:9048531989,node,Kruidvat,Kruidvat,Kruidvat,7969,,Koningshoek,92054,3144BA,Maassluis,51.9283915,4.2400809
+node:9101302058,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Slinge,191,3085ER,Rotterdam,51.8737373,4.4906609
+node:9114962340,node,PLUS,PLUS,PLUS,,,Deltaplein,300,2554GW,'s-Gravenhage,52.0685995,4.2212729
+node:9120627323,node,Albert Heijn,Albert Heijn,Albert Heijn,1216,,Het Kleine Loo,342,2592CK,'s-Gravenhage,52.0918359,4.3567207
+node:9175130530,node,LIDL,Lidl,Lidl,,,Porseleinvlinderstraat,15,2288HX,Rijswijk,52.022045,4.339439
+node:9318757014,node,LIDL,Lidl,Lidl,,,Albert Plesmanstraat,21,2871HJ,Schoonhoven,51.951893,4.8446142
+node:9461350027,node,HEMA,HEMA,HEMA,,,Kopermolen,35,2317PA,Leiden,52.1768767,4.5051439
+node:9592647225,node,ALDI,ALDI,ALDI,,,Diamantplein,,,,52.1568433,4.4651672
+node:9693380722,node,Zeeman,Zeeman,Zeeman,7017,,Poldermolendreef,47,2807HA,Gouda,52.0106967,4.7452019
+node:9740799900,node,LIDL,Lidl,Lidl,,,Burgemeester van Loonstraat,72,4651CE,Steenbergen,51.5844718,4.3143088
+node:9843652505,node,Zeeman,Zeeman,Zeeman,,,Koperwiek,77,2903AD,Capelle aan den IJssel,51.930656,4.5890244
+node:9895358716,node,Kruidvat,Kruidvat,Kruidvat,7972,,Het Kleine Loo,390,2592CK,'s-Gravenhage,52.0922358,4.3582387
+node:9946598909,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Nico de Regtplein,5,3218XW,Heenvliet,51.8621144,4.2355823
+node:9970460839,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Zuidplein,60H,3083CW,Rotterdam,51.8884745,4.4896147
+node:10249513508,node,ALDI,ALDI,ALDI,,,Van Eesterenplein,182,3315KW,Dordrecht,51.8029199,4.716292
+node:10278844863,node,ALDI,ALDI,ALDI,,,Westpark,3A,2771RV,Boskoop,52.0756608,4.6331535
+node:10509002041,node,Hoogvliet,Hoogvliet,Hoogvliet,,,,,,,51.8633019,4.3528286
+node:10509002043,node,Hoogvliet,Hoogvliet,Hoogvliet,,,,,,,51.8633944,4.3522724
+node:10723371711,node,Albert Heijn,Albert Heijn,AH pickup point,,,,,,,52.0433852,4.4760129
+node:10757550579,node,PLUS,PLUS,PLUS,,,Weespad,33,3257KJ,Ooltgensplaat,51.6823103,4.3468944
+node:11040439884,node,ALDI,ALDI,ALDI,,,Peulenplein,1,3371XV,Hardinxveld-Giessendam,51.8239173,4.8271689
+node:11262154500,node,LIDL,Lidl,Lidl,,,Zuidplein,624,3083CX,Rotterdam,51.8883681,4.491349
+node:11388612415,node,ALDI,ALDI,ALDI,,,Dr. H.B. Wiardi Beckmanplein,59a,4207NA,Gorinchem,51.8368657,4.9934617
+node:11460591703,node,ALDI,ALDI,ALDI,,,Betje Wolffstraat,207,2533HM,'s-Gravenhage,52.0479414,4.2919283
+node:11488287551,node,ALDI,ALDI,ALDI,,,Lindoduin,1,2583BG,'s-Gravenhage,52.1005449,4.2736284
+node:11591057888,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Thomas Mannsingel,24,2553DA,'s-Gravenhage,52.0402543,4.2340334
+node:11686063849,node,Albert Heijn,Albert Heijn,Albert Heijn,2312,,Binckhorstlaan,137,2516BA,'s-Gravenhage,52.0679662,4.3377732
+node:11830563973,node,Dirk,Dirk,Dirk,,,Concordiastraat,2,2171GL,Sassenheim,52.2286413,4.5259165
+node:11941789073,node,HEMA,HEMA,HEMA,,,Siciliëboulevard,418,3059XT,Rotterdam,51.9810554,4.5819774
+node:12168851516,node,PLUS,PLUS,PLUS Hoogendoorn,,,Molendijk,105,3466NB,Waarder,52.0636282,4.8205522
+node:12184475682,node,Zeeman,Zeeman,Zeeman,,,,,,,52.0666732,4.2460812
+node:12189041547,node,LIDL,Lidl,Lidl,,,Schermerhoek,509,2905TW,Capelle aan den IJssel,51.9420782,4.6003566
+node:12250861675,node,Albert Heijn,Albert Heijn,Albert Heijn,8544,,Gravin Sabinastraat,52,3284AP,Zuid-Beijerland,51.7506484,4.3668863
+node:12274590879,node,LIDL,Lidl,Lidl,,,De Hofjes,3,3241ML,Middelharnis,51.753027,4.1746071
+node:12386150530,node,LIDL,Lidl,Lidl,,,Spinozaweg,187,3076EL,Rotterdam,51.8774254,4.5212121
+node:12487017372,node,Dirk,Dirk,Dirk,,,Theaterplein,21,2711EK,Zoetermeer,52.061818,4.492806
+node:12913045727,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Ceintuurbaan,131A,3051KA,Rotterdam,51.9424966,4.4770473
+node:13045357239,node,Hoogvliet,Hoogvliet,Hoogvliet,,,,,,,51.8611641,4.3835487
+node:13045357241,node,Hoogvliet,Hoogvliet,Hoogvliet,,,,,,,51.864451,4.3676248
+node:13174128859,node,Hoogvliet,Hoogvliet,Hoogvliet,,,Beijerlandselaan,2A,3074EJ,Rotterdam,51.8988836,4.5108554
+node:13228135115,node,HEMA,HEMA,HEMA,,,,,,,51.8251312,4.4122027
+node:13245458816,node,Albert Heijn,Albert Heijn,Albert Heijn,,,Stationsplein,45,,,51.9235254,4.4689943
+node:13322192030,node,Zeeman,Zeeman,Zeeman,,,Poolsterstraat,161,3067LW,Rotterdam,51.9472474,4.5551542
+node:13564406461,node,LIDL,Lidl,Lidl,,,Leyweg,709S,2545GM,'s-Gravenhage,52.0464039,4.2776382
+node:13704097180,node,Hoogvliet,Hoogvliet,Hoogvliet,,,,,,,51.8644178,4.3677673
+node:13704097181,node,Hoogvliet,Hoogvliet,Hoogvliet,,,,,,,51.8648295,4.3679864
+way:40140206,way,LIDL,Lidl,Lidl,,,,,,,52.0173815,4.5339243
+way:40401505,way,PLUS,PLUS,PLUS,,,,,,,52.0193941,4.4286576
+way:93456369,way,Albert Heijn,Albert Heijn,Albert Heijn,,,,,,,52.2019813,4.4271433
+way:139261203,way,LIDL,Lidl,Lidl,,,,,,,52.0096556,4.7005197
+way:262756724,way,LIDL,Lidl,Lidl,,,Postweide,137,4285DV,Woudrichem,51.8092719,4.999524
+way:272959901,way,Dirk,Dirk,Dirk,,,,,,,51.8282186,4.4097795
+way:668773166,way,LIDL,Lidl,Lidl,,,,,,,52.0159849,4.4304355
+way:908086515,way,Albert Heijn,Albert Heijn,Albert Heijn,,,,,,,51.9944635,4.396083
+relation:1411102,relation,Hoogvliet,Hoogvliet,Hoogvliet,,,,,,,51.8600292,4.3593223
+relation:7685878,relation,Hoogvliet,Hoogvliet,Hoogvliet,,,,,,,51.8606244,4.3664638
+node:44324523,node,Train station,Vlaardingen West,Vlaardingen West,,,,,,,51.9037705,4.3151182
+node:45018824,node,Train station,Driemanspolder,Driemanspolder,,,,,,,52.0484521,4.4772981
+node:45099226,node,Train station,Buytenwegh,Buytenwegh,,,,,,,52.0667621,4.4786685
+node:45112674,node,Train station,Forepark,Forepark,FPA,,,,,,52.0698797,4.392994
+node:45920072,node,Train station,Nieuw Vennep,Nieuw Vennep,,,,,,,52.2588593,4.6453582
+node:247389009,node,Train station,Willem Dreeslaan,Willem Dreeslaan,,,,,,,52.0652767,4.5345966
+node:291982984,node,Train station,Leidschenveen,Leidschenveen,LVN,,,,,,52.0647304,4.400391
+node:618219519,node,Bus station,Tol Oost,Tol Oost,,,,,,,51.8004932,4.9343039
+node:685184705,node,Bus station,Rotterdam Noord,Rotterdam Noord,,,,,,,51.9417948,4.4815277
+node:1374846599,node,Bus station,Busstation,Busstation,,,,,,,51.9932693,4.211251
+node:1426083739,node,Bus station,Den Haag Centraal,Den Haag Centraal,,,,,,,52.0803312,4.3252025
+node:1472503001,node,Bus station,Vijfsluizen,Vijfsluizen,,,,,,,51.909425,4.3717045
+node:1472503005,node,Bus station,Station Vlaardingen Oost,Station Vlaardingen Oost,,,,,,,51.9105315,4.361238
+node:1559848002,node,Bus station,Altenahove,Altenahove,,,,,,,51.7700809,4.9585328
+node:1563570846,node,Train station,Sassenheim,Sassenheim,,,,,,,52.2152104,4.5169358
+node:1563572561,node,Bus station,Station,Station,,,,,,,52.2154784,4.5163588
+node:1666065118,node,Bus station,Station,Station,,,,,,,51.8331869,4.9671726
+node:1889797480,node,Bus station,Capelsebrug Metro,Capelsebrug Metro,,,,,,,51.9210906,4.5584904
+node:1962328712,node,Train station,Alphen aan den Rijn,Alphen aan den Rijn,,,,,,,52.1248061,4.6571053
+node:2191684835,node,Bus station,Busstation Stellendam,Busstation Stellendam,"104, 130, 136, 604, 630, 802, 835, 836",,,,,,51.8088168,4.0261519
+node:2192612225,node,Bus station,Busstation Oude-Tonge,Busstation Oude-Tonge,"102, 133, 436",,,,,,51.6958756,4.2125593
+node:2266702085,node,Bus station,Centraal Station,Centraal Station,,,,,,,51.8075338,4.6693846
+node:2786292541,node,Train station,Gorinchem,Gorinchem,,,Stationsweg,15,4205AA,Gorinchem,51.8335723,4.9674612
+node:3149917960,node,Train station,Berkel Westpolder,Berkel Westpolder,,,,,,,51.9900765,4.4543595
+node:3149917961,node,Metro station,Beurs,Beurs,,"A, B, C, D, E",,,,,51.9179985,4.4808632
+node:3149917962,node,Metro station,Blijdorp,Blijdorp,,,,,,,51.9306162,4.4581761
+node:3149917963,node,Metro station,De Akkers,De Akkers,,,,,,,51.8333189,4.3198989
+node:3149917964,node,Metro station,Heemraadlaan,Heemraadlaan,,,,,,,51.8377526,4.3316246
+node:3149917966,node,Train station,Leidschendam-Voorburg,Leidschendam-Voorburg,,,,,,,52.0775803,4.3820605
+node:3149917967,node,Metro station,Leuvehaven,Leuvehaven,,,,,,,51.9140336,4.4819906
+node:3149917968,node,Metro station,Maashaven,Maashaven,,,,,,,51.8971935,4.4947569
+node:3149917970,node,Train station,Meijersplein / Airport,Meijersplein / Airport,,,,,,,51.9559206,4.4622246
+node:3149917971,node,Train station,Melanchthonweg,Melanchthonweg,,,,,,,51.948473,4.4646343
+node:3149917972,node,Train station,Nootdorp,Nootdorp,,,,,,,52.0475517,4.4147041
+node:3149917973,node,Train station,Pijnacker Centrum,Pijnacker Centrum,,,,,,,52.0205662,4.4369745
+node:3149917974,node,Train station,Pijnacker Zuid,Pijnacker Zuid,,,,,,,52.0050029,4.445805
+node:3149917975,node,Metro station,Poortugaal,Poortugaal,,,,,,,51.8617237,4.3957931
+node:3149917976,node,Metro station,Rhoon,Rhoon,,,,,,,51.8591359,4.4194918
+node:3149917977,node,Metro station,Rijnhaven,Rijnhaven,,,,,,,51.9035842,4.4967979
+node:3149917978,node,Train station,Rodenrijs,Rodenrijs,,,,,,,51.9754013,4.4608354
+node:3149917979,node,Metro station,Spijkenisse Centrum,Spijkenisse Centrum,,,,,,,51.8465462,4.3344573
+node:3149917980,node,Metro station,Stadhuis,Stadhuis,,,,,,,51.9232371,4.4785118
+node:3149917982,node,Metro station,Tussenwater,Tussenwater,,,,,,,51.8626297,4.3767716
+node:3149917983,node,Train station,Voorburg 't Loo,Voorburg 't Loo,,,,,,,52.0823292,4.3653147
+node:3149917984,node,Metro station,Wilhelminaplein,Wilhelminaplein,,,,,,,51.9078083,4.4923761
+node:3149917985,node,Metro station,Zalmplaat,Zalmplaat,,,,,,,51.8549416,4.3625218
+node:3149917986,node,Metro station,Zuidplein,Zuidplein,ZPL,"D, E",,,,,51.8868946,4.4883271
+node:3234670748,node,Bus station,Burgemeester Winklerplein,Burgemeester Winklerplein,,,,,,,51.8229893,4.7762238
+node:3376839743,node,Train station,Delft,Delft,,,Stationsplein,3,2611BV,Delft,52.0075518,4.3565807
+node:3479331097,node,Train station,Den Haag Centraal,Den Haag Centraal,,,,,,,52.0808443,4.3245487
+node:3497550450,node,Train station,Den Haag HS,Den Haag HS,,,,,,,52.0701372,4.3222758
+node:3501464156,node,Train station,Den Haag Moerwijk,Den Haag Moerwijk,,,,,,,52.054519,4.3085449
+node:3504104382,node,Train station,Den Haag Laan van NOI,Den Haag Laan van NOI,,,,,,,52.0789705,4.3432643
+node:3505712905,node,Train station,Den Haag Mariahoeve,Den Haag Mariahoeve,,,,,,,52.0909985,4.3700691
+node:3507247429,node,Train station,Voorburg,Voorburg,,,,,,,52.0665882,4.3595644
+node:3508543971,node,Train station,Den Haag Ypenburg,Den Haag Ypenburg,,,,,,,52.0558168,4.390848
+node:3517452398,node,Train station,Voorweg Laag,Voorweg Laag,,,,,,,52.0627697,4.4705733
+node:3517471133,node,Train station,Voorweg Hoog,Voorweg Hoog,,,,,,,52.0629362,4.4711784
+node:3518163015,node,Train station,Centrum-West,Centrum-West,,,,,,,52.0606493,4.4834971
+node:3519612824,node,Train station,Dorp,Dorp,,,,,,,52.0544224,4.4921412
+node:3519649713,node,Train station,Delftsewallen,Delftsewallen,,,,,,,52.0508275,4.4870404
+node:3519955804,node,Train station,Meerzicht,Meerzicht,,,,,,,52.0554285,4.4699165
+node:3520189614,node,Train station,De Leyens,De Leyens,,,,,,,52.0719449,4.4949009
+node:3520398377,node,Train station,Leidsewallen,Leidsewallen,,,,,,,52.0690131,4.5095883
+node:3520700034,node,Train station,Seghwaert,Seghwaert,,,,,,,52.0630519,4.515322
+node:3520739916,node,Train station,Palenstein,Palenstein,,,,,,,52.0596852,4.5064191
+node:3526392072,node,Train station,Oosterheem,Oosterheem,,,,,,,52.0603312,4.5426551
+node:3526444979,node,Train station,Javalaan,Javalaan,,,,,,,52.0537378,4.5378303
+node:3827196189,node,Train station,Zwijndrecht,Zwijndrecht,,,,,,,51.8152743,4.6411824
+node:3827257157,node,Train station,Barendrecht,Barendrecht,,,,,,,51.8552885,4.5526538
+node:4048801938,node,Metro station,'s-Gravenweg,'s-Gravenweg,,,,,,,51.919502,4.5476727
+node:4048801939,node,Train station,Ambachtsland,Ambachtsland,,,,,,,51.9657663,4.5702668
+node:4048801940,node,Train station,Binnenhof,Binnenhof,,,Binnenhof,2,3069KV,Rotterdam,51.9603316,4.5356539
+node:4048801941,node,Metro station,Capelle Centrum,Capelle Centrum,,,,,,,51.9313801,4.5895585
+node:4048801942,node,Metro station,Capelsebrug,Capelsebrug,,"A, B, C",,,,,51.9214526,4.5579589
+node:4048801943,node,Metro station,Coolhaven,Coolhaven,,,,,,,51.9094712,4.4582888
+node:4048801944,node,Metro station,De Terp,De Terp,,"A, B, C",,,,,51.9359471,4.6003816
+node:4048801945,node,Train station,De Tochten,De Tochten,,,,,,,51.9688713,4.5784685
+node:4048801946,node,Metro station,Delfshaven,Delfshaven,,,,,,,51.9099946,4.4457004
+node:4048801947,node,Metro station,Dijkzigt,Dijkzigt,,,,,,,51.9122378,4.4661162
+node:4048801948,node,Metro station,Eendrachtsplein,Eendrachtsplein,,,,,,,51.916333,4.4737376
+node:4048801949,node,Metro station,Gerdesiaweg,Gerdesiaweg,,"A, B, C, D",,,,,51.925903,4.505848
+node:4048801950,node,Train station,Graskruid,Graskruid,,,,,,,51.957222,4.5494492
+node:4048801951,node,Train station,Hesseplaats,Hesseplaats,,,,,,,51.9632093,4.5531639
+node:4048801954,node,Metro station,Kralingse Zoom,Kralingse Zoom,,"A, B, C",,,,,51.9214103,4.5338512
+node:4048801956,node,Train station,Nesselande,Nesselande,,,,,,,51.979685,4.5865432
+node:4048801957,node,Train station,Nieuw Verlaat,Nieuw Verlaat,,,,,,,51.964821,4.5614524
+node:4048801958,node,Train station,Oosterflank,Oosterflank,,,,,,,51.9452288,4.5546319
+node:4048801959,node,Metro station,Oostplein,Oostplein,,"A, B, C, D",,,,,51.9233607,4.4969859
+node:4048801960,node,Metro station,Parkweg,Parkweg,,,,,,,51.9212698,4.393958
+node:4048801961,node,Metro station,Pernis,Pernis,,,,,,,51.8849426,4.3817895
+node:4048801962,node,Train station,Prinsenlaan,Prinsenlaan,,,,,,,51.9407693,4.5565395
+node:4048801963,node,Train station,Romeynshof,Romeynshof,,,,,,,51.9615094,4.5428712
+node:4048801964,node,Train station,Rotterdam Alexander,Rotterdam Alexander,,,,,,,51.9517162,4.5524827
+node:4048801966,node,Train station,Rotterdam Blaak,Rotterdam Blaak,,,,,,,51.9200723,4.4890736
+node:4048801967,node,Train station,Rotterdam Centraal,Rotterdam Centraal,,,,,,,51.9250574,4.4692289
+node:4048801968,node,Train station,Schenkel,Schenkel,,,,,,,51.9319373,4.5634734
+node:4048801969,node,Train station,Schiedam Centrum,Schiedam Centrum,,,,,,,51.9220349,4.4087428
+node:4048801970,node,Metro station,Slinge,Slinge,SLG,"D, E",,,,,51.8745879,4.4777323
+node:4048801971,node,Metro station,Slotlaan,Slotlaan,,,,,,,51.9284776,4.578324
+node:4048801972,node,Metro station,Troelstralaan,Troelstralaan,,,,,,,51.9155498,4.3846339
+node:4048801973,node,Metro station,Vijfsluizen,Vijfsluizen,,,,,,,51.9091538,4.3719899
+node:4048801974,node,Metro station,Voorschoterlaan,Voorschoterlaan,,"A, B, C",,,,,51.9250006,4.5130582
+node:4203968191,node,Train station,Woerden,Woerden,,,,,,,52.0850884,4.8924874
+node:4203968192,node,Train station,Zoetermeer Oost,Zoetermeer Oost,,,,,,,52.0463461,4.4934339
+node:4203968193,node,Train station,Zoetermeer,Zoetermeer,,,,,,,52.0475562,4.476916
+node:4346546237,node,Train station,Arkel,Arkel,,,,,,,51.8721203,4.9927723
+node:4347209276,node,Train station,Hardinxveld-Giessendam,Hardinxveld-Giessendam,,,,,,,51.8303521,4.8355964
+node:4425618606,node,Train station,Dordrecht,Dordrecht,,,,,,,51.8075316,4.6677478
+node:4487545500,node,Train station,Gouda,Gouda,,,,,,,52.0174245,4.7061636
+node:5193927668,node,Metro station,Rotterdam Centraal,Rotterdam Centraal,,,,,,,51.9239677,4.4697987
+node:5267735554,node,Metro station,Den Haag Centraal,Den Haag Centraal,,,,,,,52.0807633,4.3255311
+node:5320427711,node,Train station,Vlaardingen Oost,Vlaardingen Oost,,,,,,,51.9101567,4.361647
+node:5320428567,node,Train station,Vlaardingen Centrum,Vlaardingen Centrum,,,,,,,51.9031357,4.3438134
+node:5320431173,node,Train station,Maassluis Centrum,Maassluis Centrum,,,,,,,51.9164305,4.2537315
+node:5320433276,node,Train station,Schiedam Nieuwland,Schiedam Nieuwland,,,,,,,51.9227659,4.383435
+node:5320436262,node,Train station,Maassluis West,Maassluis West,,,,,,,51.9260714,4.235402
+node:5410560059,node,Train station,Lansingerland-Zoetermeer,Lansingerland-Zoetermeer,,,,,,,52.040963,4.5189245
+node:5732099841,node,Bus station,Metro Centrum,Metro Centrum,,,,,,,51.8458666,4.3336292
+node:6028127347,node,Train station,Van Tuyllpark,Van Tuyllpark,,,,,,,52.0470643,4.5289842
+node:6202080926,node,Train station,Steendijkpolder,Steendijkpolder,,,,,,,51.9325971,4.2248525
+node:6206333075,node,Train station,Hoek van Holland Haven,Hoek van Holland Haven,,,,,,,51.976668,4.1275061
+node:6220787797,node,Bus station,Marconiplein,Marconiplein,,,,,,,51.91355,4.431477
+node:6501644177,node,Train station,Alexander,Alexander,,,,,,,51.9514281,4.5519103
+node:6943877176,node,Train station,Delft Campus,Delft Campus,,,,,,,51.9911036,4.3646868
+node:7392110321,node,Train station,Stadhuis,Stadhuis,,,,,,,52.061088,4.4931162
+node:7515219712,node,Train station,Oudenbosch,Oudenbosch,,,,,,,51.5878989,4.5334608
+node:7515219713,node,Train station,Zevenbergen,Zevenbergen,,,,,,,51.6413438,4.6100851
+node:7515233169,node,Train station,Lage Zwaluwe,Lage Zwaluwe,,,,,,,51.6901564,4.6637116
+node:7515233170,node,Train station,Breda-Prinsenbeek,Breda-Prinsenbeek,,,Westerhagelaan,15,,Breda,51.6057193,4.7214222
+node:7515242512,node,Train station,Dordrecht Zuid,Dordrecht Zuid,,,,,,,51.79017,4.6715744
+node:7606436205,node,Train station,Boven Hardinxveld,Boven Hardinxveld,,,,,,,51.8323509,4.8785268
+node:7606436206,node,Train station,Hardinxveld Blauwe Zoom,Hardinxveld Blauwe Zoom,,,,,,,51.8295797,4.8157538
+node:7606436207,node,Train station,Sliedrecht,Sliedrecht,,,,,,,51.8296105,4.7782401
+node:7606436208,node,Train station,Sliedrecht Baanhoek,Sliedrecht Baanhoek,,,,,,,51.8293478,4.7429954
+node:7606436209,node,Train station,Dordrecht Stadspolders,Dordrecht Stadspolders,,,,,,,51.8019721,4.7162093
+node:7606551859,node,Train station,Rijswijk,Rijswijk,,,,,,,52.03755,4.3220394
+node:7606551860,node,Train station,Voorschoten,Voorschoten,,,,,,,52.1262326,4.4336799
+node:7606551861,node,Train station,De Vink,De Vink,,,,,,,52.1471818,4.4563018
+node:7606551862,node,Train station,Leiden Lammenschans,Leiden Lammenschans,,,,,,,52.1467516,4.4929317
+node:7606551863,node,Train station,Bodegraven,Bodegraven,,,,,,,52.0814538,4.7462503
+node:7606551877,node,Train station,Voorhout,Voorhout,,,,,,,52.2253573,4.484053
+node:7606556446,node,Train station,Nieuwerkerk aan den IJssel,Nieuwerkerk aan den IJssel,,,,,,,51.9653044,4.6168787
+node:7606556447,node,Train station,Capelle Schollevaar,Capelle Schollevaar,,,,,,,51.9541176,4.5840957
+node:7606556448,node,Train station,Rotterdam Noord,Rotterdam Noord,,,,,,,51.9422622,4.4815812
+node:7606556449,node,Train station,Rotterdam Zuid,Rotterdam Zuid,,,,,,,51.9049018,4.5098521
+node:7606556450,node,Train station,Rotterdam Lombardijen,Rotterdam Lombardijen,,,,,,,51.8803596,4.5310527
+node:7606567286,node,Train station,Gouda Goverwelle,Gouda Goverwelle,,,,,,,52.0150128,4.7420993
+node:7606657354,node,Train station,Waddinxveen Triangel,Waddinxveen Triangel,,,,,,,52.0272134,4.6490359
+node:7606657355,node,Train station,Waddinxveen,Waddinxveen,,,,,,,52.0440583,4.6499035
+node:7606657356,node,Train station,Waddinxveen Noord,Waddinxveen Noord,,,,,,,52.0552626,4.648369
+node:7606657357,node,Train station,Boskoop Snijdelwijk,Boskoop Snijdelwijk,,,,,,,52.067341,4.6462703
+node:7606657358,node,Train station,Boskoop,Boskoop,,,,,,,52.0770639,4.6466297
+node:7657203017,node,Train station,Grote Markt,Grote Markt,,,,,,,52.0755925,4.3095253
+node:7657203018,node,Train station,Spui,Spui,,,,,,,52.0772798,4.3143067
+node:7657203019,node,Train station,Centraal Station,Centraal Station,,,,,,,52.0810996,4.3242084
+node:7657203020,node,Train station,Beatrixkwartier,Beatrixkwartier,,,,,,,52.0799782,4.3349578
+node:8809765346,node,Train station,Hoek van Holland Strand,Hoek van Holland Strand,,,Badweg,100,3151HA,Hoek van Holland,51.9869919,4.1054542
+node:9071577584,node,Train station,Museum,Museum,,,,,,,52.1594303,4.44381
+node:9570781849,node,Train station,Lansingerland-Zoetermeer,Lansingerland-Zoetermeer,,,,,,,52.0415172,4.5191922
+node:9604567339,node,Train station,Leiden Centraal,Leiden Centraal,,,,,,,52.166319,4.482286
+node:13892622467,node,Train station,Achterveld,Achterveld,,,,,,,52.0223252,5.0285658
+way:25921353,way,Bus station,,,,,,,,,52.1651066,4.4821254
+way:54089319,way,Metro station,,,,,,,,,51.8971746,4.4945907
+way:255337437,way,Metro station,Dijkzigt,Dijkzigt,,,,,,,51.9124213,4.4663628
+way:255337438,way,Metro station,Eendrachtsplein,Eendrachtsplein,,,,,,,51.9162175,4.4732151
+way:274065838,way,Metro station,Troelstralaan,Troelstralaan,,,,,,,51.9155787,4.3846482
+way:274157538,way,Metro station,Parkweg,Parkweg,,,,,,,51.9212189,4.3938254
+way:275004827,way,Metro station,Delfshaven,Delfshaven,,,,,,,51.9100277,4.4464297
+way:275004894,way,Metro station,Marconiplein,Marconiplein,,,,,,,51.9130239,4.4335921
+way:275221307,way,Metro station,Coolhaven,Coolhaven,,,,,,,51.9094855,4.4583028
+way:275889469,way,Metro station,Oostplein,Oostplein,,"A, B, C, D",,,,,51.9230915,4.4969546
+way:275889471,way,Metro station,Gerdesiaweg,Gerdesiaweg,,"A, B, C, D",,,,,51.9259497,4.5052142
+way:285131089,way,Train station,Valkenburg ZH,Valkenburg ZH,,,J. Pellenbargweg,1B,2235SP,Valkenburg,52.1594092,4.4437074
+way:391048885,way,Bus station,Station,Station,,,,,,,52.0855969,4.892566
+way:428995789,way,Bus station,Busstation,Busstation,,,,,,,51.5868732,4.4554295
+way:428995834,way,Bus station,Tol West,Tol West,,,,,,,51.8013319,4.9300349
+way:456466624,way,Metro station,,,,,,,,,51.9033634,4.4967442
+way:475835817,way,Bus station,Centrum West,Centrum West,,,,,,,52.0611768,4.4827887
+way:499681234,way,Bus station,Station Barendrecht,Station Barendrecht,,,,,,,51.8546913,4.5518059
+way:938570358,way,Bus station,OV-knooppunt Leyenburg,OV-knooppunt Leyenburg,,,,,,,52.0569837,4.2659496
+way:1070088780,way,Bus station,Zuidplein,Zuidplein,,,,,,,51.8878602,4.4893957
+way:1097970789,way,Bus station,Busstation Heinenoord,Busstation Heinenoord,,,,,,,51.8151845,4.4957631
+way:1104476256,way,Bus station,Rodenrijs Metro,Rodenrijs Metro,,,,,,,51.9756331,4.4616297
+way:1191589891,way,Dirk,Dirksland Ziekenhuis,Dirksland Ziekenhuis,"436, 437",,,,,,51.750596,4.0997052
+way:1493369103,way,Bus station,Station Lansingerland-Zoetermeer Noordplein,Station Lansingerland-Zoetermeer Noordplein,,,,,,,52.0415994,4.519951
+way:1493425314,way,Bus station,Station Lansingerland-Zoetermeer Zuidplein,Station Lansingerland-Zoetermeer Zuidplein,,,,,,,52.0402425,4.5174862
+way:1524350044,way,Bus station,Wethouder van der Veldenweg,Wethouder van der Veldenweg,,,,,,,51.7321219,4.4451248
